@@ -10,6 +10,7 @@ import reactor.netty.DisposableServer;
 import reactor.netty.http.server.HttpServer;
 import reactor.netty.http.server.HttpServerRequest;
 import reactor.netty.http.server.HttpServerResponse;
+import reactor.netty.resources.LoopResources;
 
 /**
  * A stand-in for an AI provider that speaks the same format, and that tests can slow down or break.
@@ -30,6 +31,8 @@ public final class Simulator {
     private final AtomicInteger calls = new AtomicInteger();
     private volatile Mode mode = Mode.OK;
     private volatile Duration first;
+    /** Its own threads, so stopping a gateway in the same process doesn't stop it too. */
+    private final LoopResources threads = LoopResources.create("simulator");
     private DisposableServer server;
 
     public Simulator(String name, Duration first) {
@@ -46,7 +49,7 @@ public final class Simulator {
     }
 
     public Simulator start(String host, int port) {
-        server = HttpServer.create().host(host).port(port)
+        server = HttpServer.create().runOn(threads).host(host).port(port)
                 .route(routes -> routes
                         .get("/health", (request, response) -> response.sendString(Mono.just("ok")))
                         .post("/behaviour", this::change)
@@ -61,6 +64,7 @@ public final class Simulator {
 
     public void stop() {
         server.disposeNow();
+        threads.dispose();
     }
 
     public Simulator behave(Mode mode) {

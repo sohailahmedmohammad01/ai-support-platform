@@ -11,12 +11,15 @@ import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.boot.builder.SpringApplicationBuilder;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.boot.test.context.SpringBootTest.WebEnvironment;
 import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
 import org.springframework.context.ConfigurableApplicationContext;
+import org.springframework.context.annotation.Bean;
 import org.springframework.data.redis.core.ReactiveStringRedisTemplate;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatusCode;
@@ -27,13 +30,10 @@ import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
 import org.springframework.web.reactive.function.client.WebClient;
 import org.testcontainers.containers.GenericContainer;
-import org.testcontainers.junit.jupiter.Container;
-import org.testcontainers.junit.jupiter.Testcontainers;
 import org.testcontainers.postgresql.PostgreSQLContainer;
 import reactor.core.publisher.Flux;
 
 /** The whole gateway with real Redis and PostgreSQL. Needs Docker. */
-@Testcontainers
 @SpringBootTest(webEnvironment = WebEnvironment.RANDOM_PORT)
 class GatewayTests {
 
@@ -41,11 +41,19 @@ class GatewayTests {
     private static final Simulator FIRST = new Simulator("first", Duration.ofMillis(10)).start("127.0.0.1", 0);
     private static final Simulator SECOND = new Simulator("second", Duration.ofMillis(10)).start("127.0.0.1", 0);
 
-    @Container @ServiceConnection(name = "redis")
-    static final GenericContainer<?> REDIS = new GenericContainer<>("redis:8-alpine").withExposedPorts(6379);
+    /** As beans, so they stop after the gateway, which writes its last usage when it stops. */
+    @TestConfiguration(proxyBeanMethods = false)
+    static class Databases {
+        @Bean @ServiceConnection(name = "redis")
+        GenericContainer<?> redis() {
+            return new GenericContainer<>("redis:8-alpine").withExposedPorts(6379);
+        }
 
-    @Container @ServiceConnection
-    static final PostgreSQLContainer POSTGRES = new PostgreSQLContainer("postgres:18-alpine");
+        @Bean @ServiceConnection
+        PostgreSQLContainer postgres() {
+            return new PostgreSQLContainer("postgres:18-alpine");
+        }
+    }
 
     @DynamicPropertySource
     static void settings(DynamicPropertyRegistry registry) {
@@ -71,6 +79,8 @@ class GatewayTests {
     @Autowired Limits limits;
     @Autowired UsageLog usage;
     @Autowired ReactiveStringRedisTemplate redis;
+    @Autowired @Qualifier("redis") GenericContainer<?> redisServer;
+    @Autowired PostgreSQLContainer postgres;
 
     @BeforeEach
     void clean() {
@@ -180,10 +190,10 @@ class GatewayTests {
     void twoCopiesTogetherNeverSpendMoreThanTheBudget() throws Exception {
         try (ConfigurableApplicationContext copy = new SpringApplicationBuilder(GatewayApplication.class).run(
                 "--server.port=0", "--management.server.port=0", "--gateway.secret=" + "t".repeat(32),
-                "--spring.data.redis.url=redis://" + REDIS.getHost() + ":" + REDIS.getMappedPort(6379),
-                "--spring.datasource.url=" + POSTGRES.getJdbcUrl(),
-                "--spring.datasource.username=" + POSTGRES.getUsername(),
-                "--spring.datasource.password=" + POSTGRES.getPassword(),
+                "--spring.data.redis.url=redis://" + redisServer.getHost() + ":" + redisServer.getMappedPort(6379),
+                "--spring.datasource.url=" + postgres.getJdbcUrl(),
+                "--spring.datasource.username=" + postgres.getUsername(),
+                "--spring.datasource.password=" + postgres.getPassword(),
                 "--gateway.max-output-tokens=100",
                 "--gateway.providers.local.url=" + FIRST.url(), "--gateway.providers.backup.url=" + SECOND.url(),
                 "--gateway.providers.local.input-price=1", "--gateway.providers.local.output-price=2",
