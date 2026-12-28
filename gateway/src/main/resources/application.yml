@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: gateway
+  http:
+    codecs:
+      max-in-memory-size: 1MB
+  data:
+    redis:
+      url: ${REDIS_URL:redis://localhost:6379}
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/platform}
+    username: ${DB_USER:platform}
+    password: ${DB_PASSWORD:}
+
+server:
+  port: 8100
+  shutdown: graceful
+
+# Health and metrics have their own port, which stays inside the network.
+management:
+  server:
+    port: 8101
+  endpoints:
+    web:
+      exposure:
+        include: health,prometheus
+
+gateway:
+  # No default on purpose: the gateway won't start without it.
+  secret: ${GATEWAY_SECRET}
+  providers:
+    local:
+      url: ${LOCAL_URL:http://localhost:11434/v1}
+      model: ${LOCAL_MODEL:qwen3:8b}
+      # The local model is free. These example prices let budgets and savings be tested.
+      input-price: 0.10
+      output-price: 0.40
+      first-word: 60s
+      whole: 180s
+    backup:
+      url: ${BACKUP_URL:http://localhost:9100/v1}
+      model: simulated
+      input-price: 0.30
+      output-price: 1.20
+  routes:
+    support: [local, backup]
+  shops:
+    lamp-shop: {requests-per-minute: 60, burst: 10, daily-budget: 1.00}
+    tea-shop: {requests-per-minute: 60, burst: 10, daily-budget: 0.25}
