@@ -19,5 +19,6 @@
   <modules>
     <module>simulator</module>
     <module>gateway</module>
+    <module>orders</module>
   </modules>
 </project>

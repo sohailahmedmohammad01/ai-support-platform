@@ -1,0 +1,261 @@
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Return backpack, size too small"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Want refund on face cream, skin reacted"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Headphones not working, send back"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Winter jacket not warm enough"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Book arrived damaged, want refund"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Face cream not suitable, return please"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Backpack got torn, need exchange"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Headphones have noise, send back"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Winter jacket wrong color, refund"}
+{"job": "refund|Hinglish|0|0", "label": "refund", "language": "Hinglish", "text": "Book not what I ordered, return"}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Need refund on running shoes, they’re broken."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Want to return the watch, it’s not working."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Please refund for the book, wrong title sent."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Return kettle, it leaks everywhere."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Can’t keep the tea, it’s expired."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Refund for running shoes, size wrong."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Return the watch, it’s faulty."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Send back the book, wrong edition."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Kettle arrived broken, need refund."}
+{"job": "refund|English|0|0", "label": "refund", "language": "English", "text": "Tea not good, want full refund."}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "Hey, can I talk to a real person?"}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "Why is no one answering?"}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "This chat is so slow."}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "I need help, not a bot."}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "Where is my support?"}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "Can't get through to someone."}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "Chat is stuck, need help."}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "No human response, please help."}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "I want to speak to a person."}
+{"job": "person|English|0|0", "label": "person", "language": "English", "text": "Service is terrible, talk to someone."}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "kya return policy hai yaar mera tab kya hoga"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "delivery charge kya hota hai aapka shop me"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "warranty kya hai tab aapka phone case"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "kya payment method hai aapka shop me"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "return kitna dino me karna hota hai"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "kya 7 days return policy hai yaar"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "kya 30 days return policy hai tab aapka desk lamp"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "delivery me kya charge hota hai yaar"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "kya aapka shop me credit card accept karte ho"}
+{"job": "policy|Hinglish|2|0", "label": "policy", "language": "Hinglish", "text": "kya 15 days me return karna hota hai yaar"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "Where is my order? I’ve been waiting forever and I need it now!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "When is my tea going to arrive? I’ve asked this a million times!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "What did I buy? I can’t find the receipt and I’m not sure!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "Why is my blender still not delivered? I need it for Christmas!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "What’s the status of my winter jacket? I’m freezing and it’s been weeks!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "When is my kettle coming? I’ve been waiting for days and I need it!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "Where is my order? I’ve checked the tracking and it says nothing!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "What did I order? I can’t remember and the email is unclear!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "Why hasn’t my desk lamp arrived yet? I need it for the office!"}
+{"job": "order|English|1|1", "label": "order", "language": "English", "text": "What’s the status of my order? I’m getting more and more frustrated!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "Why is the sky blue? I need an answer now!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "Can someone please explain why my code isn’t working? This is urgent!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "Why do I always get bad grades? Help!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "When is the next episode of that show coming out? I’m dying!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "How do I fix my broken phone case? It’s not even a holiday!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "Is it true that aliens are real? I need confirmation!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "Why does my blender not work? I bought it yesterday!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "I need advice on how to deal with my parents. They’re driving me insane!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "What’s the best way to study for exams? I have a test tomorrow!"}
+{"job": "other|English|1|0", "label": "other", "language": "English", "text": "Why do I always miss the bus? It’s not fair!"}
+{"job": "other|Hinglish|1|0", "label": "other", "language": "Hinglish", "text": "Kya bol raha hai yahan? Kuch nahi aarahe hai!"}
+{"job": "other|Hinglish|1|0", "label": "other", "language": "Hinglish", "text": "Kya hota hai? Kaliya ki aayi hai kya?"}
+{"job": "other|Hinglish|1|0", "label": "other", "language": "Hinglish", "text": "Kya kuch nahi hai yahan? Kuch nahi aarahe hai!"}
+{"job": "other|Hinglish|1|0", "label": "other", "language": "Hinglish", "text": "Ab kya hota hai? Kaliya ki aayi hai kya?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya hua? 😅"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Mujhe math ka question nahi samajh aaya"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya new movies release hui?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya karte ho free time me?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya app se music download karte ho?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya aur new gadgets aayenge?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya karte ho weekend me?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya mobile app best hai?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya aur tech news hai?"}
+{"job": "other|Hinglish|0|0", "label": "other", "language": "Hinglish", "text": "Kya aur app chal raha hai?"}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¡Dónde está mi pedido! No he recibido nada y ya pasaron cinco días."}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Cuándo llegará mi envío? Estoy esperando desde hace días y no hay respuesta."}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Qué compré? No recuerdo el nombre del producto y no veo nada en mi cuenta."}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Mi pedido está listo? ¡No me digas que está en proceso, que no me sirve de nada!"}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¡No entiendo! ¿Dónde está mi winter jacket? Lo pagué hace una semana."}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Cuándo llegarán mis running shoes? No puedo esperar más, necesito el envío hoy."}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Por qué mi pedido no ha llegado? No me gusta esperar y ahora me siento ignorado."}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Qué estado tiene mi orden? ¿Está en camino o ya fue entregado?"}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Dónde está mi phone case? Lo pedí hace dos días y ya no aguanto más."}
+{"job": "order|Spanish|1|0", "label": "order", "language": "Spanish", "text": "¿Mi face cream llegó? No he recibido nada y me estoy poniendo nervioso."}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Könntest du mir vielleicht sagen, ob es in der Gegend hier oft regnet? Ich habe gerade ein Fenster geöffnet und fühle mich etwas unwohl."}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Ich frage nur, weil ich gerade einen kurzen Spaziergang plane – gibt es in der Umgebung schöne Parks oder Sehenswürdigkeiten?"}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Könntest du mir vielleicht einen Tipp geben, wie man bei schlechtem Wetter gut schlafen kann? Ich habe das Gefühl, ich schlafe nicht so gut wie sonst."}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Ich habe einen kleinen Tipp für dich: hast du vielleicht einen Laptop-USB-Anschluss in deinem Büro? Ich arbeite gerade an einem Projekt, das etwas an der Technik erfordert."}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Kannst du mir sagen, ob du weißt, was die Temperaturen heute so machen? Ich habe das Gefühl, dass es heute besonders kalt ist."}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Ich frage nur, weil ich gerade an einen alten Freund denke – hast du hier vielleicht einen Café, in dem man gut Zeit verbringen kann?"}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Könntest du mir sagen, ob es hier in der Gegend oft Musikfeste gibt? Ich versuche, meine Woche abzurunden, ohne zu viel zu tun."}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Ich habe gerade eine Frage zu einem alten Projekt – hast du vielleicht Zeit, mir einen kurzen Rat zu geben?"}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Kannst du mir sagen, ob es hier in der Gegend gute Spazierwege gibt? Ich suche gerade nach einer Möglichkeit, abends etwas zu unternehmen."}
+{"job": "other|German|4|0", "label": "other", "language": "German", "text": "Ich frage nur, weil ich gerade an einen Film denke – gibt es hier in der Gegend vielleicht einen Kino-Event oder eine Ausstellung, die mir gefallen könnte?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "Where is my order?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "When will my headphones arrive?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "What did I buy?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "Status of my winter jacket?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "When is my chair coming?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "Where's my face cream?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "What's my order status?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "When do I get my watch?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "Where are my headphones?"}
+{"job": "order|English|0|0", "label": "order", "language": "English", "text": "What's the status of my order?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "Can I return a chair if it's not right for me?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "How long do I have to return a backpack?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "Do you offer free delivery on face cream?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "What payment methods do you accept?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "Is there a warranty on the blender?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "How do I return a toy I ordered?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "Can I exchange a chair for another one?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "What's the return policy for face cream?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "Do you charge for returns on backpacks?"}
+{"job": "policy|English|0|1", "label": "policy", "language": "English", "text": "How long is the warranty on the blender?"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "can i ask you something about the weather today i think its getting colder than yesterday"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "i need help with my homework can you explain how to solve this math problem"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "how do i make my own curtains from old clothes i have some fabric left over"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "my dog is acting weird today is it normal or should i take him to the vet"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "did you know that the earth is round and that makes sense but why is it not flat"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "i found a toy in the park and i dont know whose it is should i keep it or give it back"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "can you recommend a good book to read that is not too long and has a happy ending"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "i want to start coding but i dont know where to begin any tips would help"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "i saw a news article about space and it said something about black holes can you explain that"}
+{"job": "other|English|2|0", "label": "other", "language": "English", "text": "i think my plant is dying but i dont know why can you tell me how to save it"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya abhi tak order ke status ko dekhe?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya maine kuch samajhna hai jo aapko pata hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya aapko pata hai ki maine ek baar phir se request kiya hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya aapko pata hai ki maine kuch time se wait kar raha hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya aapko pata hai ki maine ek baar phir se order cancel kar diya hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya maine aapko kuch request kiya hai jo aapko pata hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya aapko pata hai ki maine ek baar phir se contact kiya hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya aapko pata hai ki maine kuch baar phir se request kiya hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya aapko pata hai ki maine aapke service me kuch problem dekhi hai?"}
+{"job": "person|Hinglish|4|0", "label": "person", "language": "Hinglish", "text": "Kya aapko pata hai ki maine kuch baar phir se order cancel kar diya hai?"}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Will mein Geld zurück, denn der Ofen ist kaputt."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Geld zurück – der Mixer war nicht wie beschrieben."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Möchte Rückgabegeld, die Vorhänge sind beschädigt."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Kann ich den Spielzeugroboter zurückgeben? Funktioniert nicht."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Rückgeld – die Uhr war nicht im Lieferumfang."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Brauche Rückgabe wegen defektem Kessel."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Geld zurück, der Mixer hat keine Leistung."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Möchte den Kessel zurückschicken, ist beschädigt."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Rückgabegeld für defektes Spielzeug."}
+{"job": "refund|German|0|0", "label": "refund", "language": "German", "text": "Kann ich die Vorhänge zurückgeben? Sie passen nicht."}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Please help me, the chatbot is not working"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Need to talk to a person, not a bot"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Order not delivered, need real support"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "This is not working, please connect me to a human"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Blender broke, can't get help from bot"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Toy arrived damaged, need actual customer service"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Backpack not as described, please speak to someone"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Headphones not working, bot can't fix it"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Chatbot is useless, I want a real person"}
+{"job": "person|Hinglish|0|0", "label": "person", "language": "Hinglish", "text": "Desk lamp is broken, no help from AI"}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Könnten Sie mir bitte jemanden zur Verfügung stellen, der mir weiterhelfen kann?"}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Vielleicht wäre es besser, wenn ich direkt mit einer Person spreche, um meine Frage zu klären."}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Ich würde gern jemanden erreichen, der meine Anfrage bearbeiten kann."}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Könnte ich einen menschlichen Ansprechpartner bekommen, um besser weiterzukommen?"}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Ich habe das Gefühl, dass die automatische Hilfe nicht ausreicht, vielleicht brauche ich jemanden direkt."}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Könnten Sie mir einen menschlichen Mitarbeiter zuweisen, der mir bei meiner Frage hilft?"}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Es wäre gut, wenn ich direkt mit einer Person sprechen könnte, um schneller zu einer Lösung zu kommen."}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Vielleicht wäre es einfacher, wenn ich jemanden erreichen könnte, der meine Anfrage bearbeitet."}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Ich würde mich freuen, wenn ich direkt mit einem Mitarbeiter sprechen könnte, um meine Sache zu klären."}
+{"job": "person|German|4|0", "label": "person", "language": "German", "text": "Könnte ich einen menschlichen Ansprechpartner kontaktieren, um meine Frage zu besprechen?"}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I was looking through the collection of winter jackets and I wanted to ask about the return policy. I'm curious if there's a specific time frame within which I can return an item if it doesn't meet my expectations, and also if there are any conditions or requirements for initiating a return, such as whether the product needs to be in its original packaging or if there are any exceptions for certain items like winter jackets. I also wanted to know if there are any additional fees involved in the return process."}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I saw a nice book listed on your site and I wanted to confirm the delivery charges. I'm not sure how the shipping costs are calculated and if there are any flat-rate options or discounts for orders over a certain amount. Also, does the delivery time vary depending on the location, and are there any specific delivery days or times that are guaranteed for standard shipping?"}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I was interested in the phone case that's on sale and wanted to check the payment methods available. I'm wondering if you accept all major credit cards, and if there are any other options like PayPal or digital wallets. I also wanted to know if there are any restrictions on payment methods for certain products or regions, and if there are any additional verification steps required for some types of transactions."}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I found a great tea product on your site and wanted to ask about the warranty policy. I'm not sure if the warranty applies to all items or only specific ones like tea products, and if there are any conditions or limitations. Also, how long does the warranty last, and is there a way to register the product for warranty coverage? Are there any exceptions for damaged goods or misuse?"}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I saw a winter jacket in your collection and wanted to ask about the return period. I'm curious if there's a set number of days for returns, like 30 days, and if there are any conditions such as whether the product must be unworn or in original condition. Also, does the return policy apply to all items or are there exceptions for certain products like winter jackets, and is there a restocking fee involved?"}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I looked at a book and wanted to know about the return and refund policy. I'm interested in knowing if returns are allowed for all items or if there are any specific restrictions, and if there are any conditions for refunds, such as whether the book needs to be in new condition or if there are any exceptions for used items. Also, how long does the refund process take and are there any additional costs involved?"}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I was browsing through the winter jacket section and wanted to ask about the delivery costs. I'm not certain how the shipping prices are determined and if there are any free shipping options for orders above a certain value. I also wanted to know if the delivery time is estimated or if there are any specific delivery windows for standard shipping, and if there are any special rates for international orders."}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I saw a toy listed on your site and wanted to check the return policy. I'm wondering if there is a specific time frame for returns, like 15 or 30 days, and if there are any conditions such as whether the toy needs to be in its original packaging or if there are any exceptions for damaged items. I also wanted to know if there are any restocking fees or if the return process is free for all products."}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I found a tea product and wanted to ask about the payment options. I'm curious if you accept all types of payment methods like credit cards, debit cards, or digital wallets, and if there are any restrictions for certain products or regions. I also wanted to know if there are any additional verification steps required for certain payment methods, and if there are any security measures in place for protecting customer information."}
+{"job": "policy|English|3|0", "label": "policy", "language": "English", "text": "I was looking at a phone case and wanted to know about the warranty. I'm interested in knowing if the warranty applies to all items or only specific products like phone cases, and if there are any conditions or limitations. Also, how long does the warranty last, and is there a way to register the product for warranty coverage? Are there any exceptions for damaged goods or misuse?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "Where's my order?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "When's my package coming?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "Status of my order?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "When will it arrive?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "What's in my shipment?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "Where is my stuff?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "When is my order here?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "What did I order?"}
+{"job": "order|English|0|1", "label": "order", "language": "English", "text": "Where's my item?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya return policy hai?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya product return kar sakte hain?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya delivery charges hain?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya free delivery hai?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya warranty deta hain?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya product 15 days return kar sakte hain?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya payment options hai?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya COD lagta hai?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya product 30 days return kar sakte hain?"}
+{"job": "policy|Hinglish|0|0", "label": "policy", "language": "Hinglish", "text": "Kya product 7 days return kar sakte hain?"}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I was hoping to get some guidance on the return process since I’m not entirely satisfied with the product I received."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I’m reaching out to see if there’s a way to exchange the item I ordered, as it didn’t quite meet my expectations."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I wanted to let you know that I’m considering returning the face cream I purchased, as it didn’t seem to work for my skin type."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "Could you let me know the steps I need to take if I decide to return the blender I bought? I’d like to make sure I understand the process."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I’m not sure if the curtains I received are the right fit for my space, so I wanted to ask about the return policy."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I received the running shoes, but I’m finding them a bit uncomfortable. I’d like to inquire about the return options."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I’m in the process of deciding whether to keep or return the tea I ordered. I wanted to check what the policy entails."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I’m thinking about returning the item I purchased, but I’m not certain if it’s possible. Could you clarify the return guidelines?"}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I’m not entirely sure if the product I received is suitable for my needs. I’d like to explore the return options available."}
+{"job": "refund|English|4|1", "label": "refund", "language": "English", "text": "I wanted to let you know that I’m looking into returning the product, as it didn’t align with what I was expecting."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’ve been trying to reach a human representative for over an hour now, and honestly, I’m getting really frustrated because the chat bot keeps repeating the same generic responses without understanding anything I’m asking about. I need to talk to someone who can actually help me with my order for the running shoes I purchased last week, and I’m not getting anywhere with this automated system."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’ve been waiting for someone to respond to my message for more than 20 minutes, and it’s really starting to annoy me. I’m not happy with the lack of customer service here, especially since I ordered a winter jacket that was supposed to arrive last week but hasn’t shown up yet. I need a real person to talk to, not just a robot that can’t help me at all."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’m really upset with the customer service I received today. I’ve tried to message the chatbot multiple times, and it just keeps giving me the same answers without addressing the actual problem. I’m trying to return a blender I bought a few weeks ago because it’s broken, and I’ve been stuck in this loop of automated responses for way too long. Please, someone, just talk to me!"}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’m writing this because I’ve spent over an hour trying to get through to a live person, and it’s just not working. I ordered a backpack that I really needed for my trip, and I’m worried it might be delayed or damaged. But the chatbot is giving me vague answers and not providing any real information. I want to speak to a real customer service rep right now!"}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I can’t believe how unresponsive this chatbot is. I’ve been trying to contact a human for over 45 minutes and it’s just not happening. I ordered curtains that were supposed to come in the last shipment, but I haven’t received them yet. I need someone to help me track the package and resolve this issue, but I’m stuck with this AI that just doesn’t care."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’m really disappointed with the level of support I’m getting here. I’ve tried to message the bot a few times, and it just keeps giving me the same generic replies. I’m trying to cancel my order for a winter jacket, but I’m not getting any real help. I need to speak to a real person because this is taking too long and I’m losing patience."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’ve been trying to get a response from someone for more than an hour, and I’m getting really fed up. The bot just keeps repeating the same answers without addressing my concerns. I ordered a blender that was supposed to be delivered two weeks ago, but it hasn’t arrived yet. I need a real person to help me track the order and resolve this issue."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’m not happy with the way the customer service is handled here. I’ve tried to contact a human multiple times, but the chatbot keeps coming back with the same useless information. I need to talk to someone about my order for a backpack that I’m planning to use for my hiking trip. This isn’t working, and I need to get real help now."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’ve been waiting for someone to reply to my message for over 30 minutes now, and I’m really losing patience. I ordered a winter jacket a few weeks ago, and I’m worried it might be damaged or lost in transit. The chatbot keeps giving me the same vague answers and not doing anything to help. I need a real person to talk to, not just an AI that can’t understand my concerns."}
+{"job": "person|English|3|0", "label": "person", "language": "English", "text": "I’m not satisfied with the level of service I’m receiving. I’ve tried to message the bot several times, and it’s not even worth the effort. I’m trying to get in touch with a human about my running shoes, which I ordered and haven’t received yet. I’m stuck in a loop of automated responses and no real assistance. Please, someone, just help me out!"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya return policy hai? Kisi bhi product ke liye kitne din mein return kar sakta hoon?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Delivery charges kya hoti hai? Kisi bhi product ke liye free delivery hai ya na?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya warranty available hai? Kisi bhi product ke liye kitna warranty period hai?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya payment methods hai? Credit card, UPI ya cash on delivery ka option hai?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kisi bhi product ke liye return policy kya hai? Kya 30 din tak return kar sakta hoon?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya desk lamp ke liye free delivery hai? Kya delivery charges hoti hai?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya headphones ke liye warranty hai? Kya 1 year ke liye available hai?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya face cream ke liye return policy hai? Kya 14 din tak return kar sakta hoon?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya watch ke liye payment methods hai? Kya cash on delivery ka option hai?"}
+{"job": "policy|Hinglish|1|0", "label": "policy", "language": "Hinglish", "text": "Kya running shoes ke liye delivery charges hoti hai? Kya free delivery hai?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Kya mera order abhi tak aaya hai ya nahi?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Kuch pata chala ke mera order kahan hai?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Mera order kis tarah ke aaya hai?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Kya mera order abhi tak delivery mein hai?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Mere pahle order ka status kya hai?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Mera order kahan hai, kya aaya hai?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Mera order ke baare mein kuch pata chala hai?"}
+{"job": "order|Hinglish|4|0", "label": "order", "language": "Hinglish", "text": "Mera order kahan hai, kya mil gaya hai?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Cuánto tiempo tengo para devolver un producto?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Qué métodos de pago aceptan?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Tienen garantía los artículos?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Qué pasa si el producto no me llega?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Cuánto cuesta el envío?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Puedo devolver un libro?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Tienen política de devoluciones?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Cuánto tiempo tarda la entrega?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Puedo pagar con tarjeta?"}
+{"job": "policy|Spanish|0|0", "label": "policy", "language": "Spanish", "text": "¿Qué garantía tienen las auriculares?"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "Why is my return still not processed after 10 days? I need to know the return policy for the backpack I bought last month!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "When will the delivery fee be added to my cart? I’ve been waiting for an answer on delivery costs for weeks!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "I keep getting charged for returns, but the shop says it's free. What’s the actual return policy for the curtains I ordered?"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "I want to know how long the warranty lasts on this winter jacket. I’ve asked three times already and never got a reply!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "When does the 30-day return window start? I bought the desk lamp a month ago and need to return it!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "Why do I have to pay for shipping when the return policy says it's free? This is about the blender I ordered!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "I need to know the payment methods accepted. I’ve asked this question five times and still no answer!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "How long do I have to return the backpack I ordered? I’m not getting a response, and I’m getting frustrated!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "I want to know the return period for the curtains I bought. I’m not going to wait forever for an answer!"}
+{"job": "policy|English|1|0", "label": "policy", "language": "English", "text": "Why isn’t the warranty information showing up for the winter jacket? I’ve asked about it multiple times and still no response!"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Hast du einen Vorschlag für ein gutes Buch?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Wie machst du das mit dem Code?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Muss ich morgen zur Schule?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Kannst du mir helfen, die Vorlesung zu verstehen?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Wie ist das Wetter heute?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Was empfiehlst du für einen Kaffee?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Hast du Lust auf einen Spaziergang?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Muss ich morgen aufstehen?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Wie sieht es mit dem Wetter morgen aus?"}
+{"job": "other|German|0|0", "label": "other", "language": "German", "text": "Wie lange brauchst du für den Kaffee?"}

@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: orders
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/platform}
+    username: ${DB_USER:platform}
+    password: ${DB_PASSWORD:}
+    hikari:
+      # The service gives up the owner's rights. See V1__orders.sql.
+      connection-init-sql: SET ROLE orders_app; SET search_path TO orders
+  flyway:
+    # Its own connection, because creating tables needs the owner's rights.
+    url: ${spring.datasource.url}
+    user: ${spring.datasource.username}
+    password: ${spring.datasource.password}
+    default-schema: orders
+  ai:
+    mcp:
+      server:
+        name: orders
+        version: 0.1.0
+        # Each call stands alone and carries its own sign-in token.
+        protocol: stateless
+        capabilities:
+          resource: false
+          prompt: false
+          completion: false
+
+server:
+  port: 8080
+
+orders:
+  # No defaults on purpose: the service won't start without them.
+  jwt-secret: ${JWT_SECRET}
+  demo-password: ${DEMO_PASSWORD}
+  agent-url: ${ASSISTANT_URL:http://localhost:8000}
+  seed: ${ORDERS_SEED:classpath:demo-shops.json}
