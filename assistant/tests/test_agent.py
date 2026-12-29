@@ -26,7 +26,7 @@ class AgentTests(unittest.TestCase):
     def setUp(self):
         self.chats = FakeChats()
         self.models_for = []
-        FakeShop.saved, FakeShop.calls, FakeKnowledge.asked = {}, [], []
+        FakeShop.saved, FakeShop.calls, FakeShop.handovers, FakeKnowledge.asked = {}, [], [], []
         self.read_reported = AsyncMock(return_value={"paid": [], "requested": []})
         self.read_claims = AsyncMock(return_value={"lamp": "DAMAGED", "mug": "DAMAGED"})
 
@@ -159,6 +159,32 @@ class AgentTests(unittest.TestCase):
         call = use("list_orders")
         client = self.start(AIMessage("Your refund is paid.", tool_calls=call.tool_calls), AIMessage("Hello."))
         self.assertNotIn("paid", str(self.send(client, "Hi").json()))
+
+    def test_a_person_gets_the_customers_own_words_once_per_message(self):
+        client = self.start(use("ask_for_person"), use("ask_for_person"), AIMessage("I told them."),
+                            AIMessage("You're welcome."))
+        chat = self.send(client, "\U0001f621" * 600 + " Let me talk to a human").json()
+        self.assertEqual(len(FakeShop.handovers), 1)
+        self.assertLessEqual(len(FakeShop.handovers[0].encode("utf-16-le")), 2000)
+        self.assertTrue(FakeShop.handovers[0].endswith("talk to a human"))
+        self.assertFalse(chat["waiting"])
+        self.assertIn("passed to the shop's support lead", chat["lines"][-1]["text"])
+        chat = self.send(client, "Thanks", chat["conversation"]).json()
+        self.assertEqual(chat["lines"][-1]["text"], "You're welcome.")
+
+    def test_a_handover_that_fails_is_not_confirmed(self):
+        client = self.start(use("ask_for_person"), AIMessage("Please try again later."))
+        with patch.object(FakeShop, "broken", True), self.assertLogs("uvicorn.error", "WARNING"):
+            chat = self.send(client, "I want a human").json()
+        self.assertEqual(chat["lines"][-1]["text"], "Please try again later.")
+        self.assertIn("did not work", self.model.seen[-1][-1].text)
+
+    def test_a_handover_and_a_refund_in_one_message(self):
+        client = self.start(use("ask_for_person"), use("refund_item", **REFUND), AIMessage("Done."))
+        chat = self.send(client, "It is broken, refund it, and I want a human").json()
+        self.assertTrue(chat["waiting"])
+        self.assertIn("passed to", chat["lines"][-2]["text"])
+        self.assertIn("Waiting for a person", chat["lines"][-1]["text"])
 
     def test_nobody_can_open_someone_elses_chat(self):
         client = self.start(AIMessage("Hello."), AIMessage("Hello again."))

@@ -49,4 +49,8 @@ if waiting:
     check("the shop's lead approves", tea_lead.post(path, json={"approve": True}).status_code == 200)
     chat = tea.get(f"/api/chat/{chat['conversation']}").json()
     check("the customer is told", "approved and paid" in chat["lines"][-1]["text"], chat["lines"][-1])
+ask(lamp, "I want to talk to a human, please.")
+asked = lead.get("/api/handovers").json()
+check("a person sees who asked for one", bool(asked) and "talk to a human" in asked[0]["message"], asked)
+check("another shop's lead doesn't", not tea_lead.get("/api/handovers").json())
 sys.exit(failed > 0)

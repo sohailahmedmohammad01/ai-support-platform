@@ -39,6 +39,8 @@ class FakeShop:
 
     saved: dict[int, dict] = {}
     calls: list[tuple] = []
+    handovers: list[str] = []
+    broken = False
 
     def __init__(self, url: str = "", token: str = ""):
         self.token = token
@@ -59,6 +61,11 @@ class FakeShop:
 
     async def refunds(self) -> dict[int, dict]:
         return dict(self.saved)
+
+    async def hand_over(self, message: str) -> None:
+        if self.broken:
+            raise ConnectionError("down")
+        self.handovers.append(message)
 
 
 class FakeKnowledge:

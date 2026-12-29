@@ -129,7 +129,7 @@ class Chat:
     async def send(self, text: str):
         await self.shop.connect()
         await self.graph.ainvoke(
-            {"messages": [HumanMessage(text)], "steps": 0, "waiting": []},
+            {"messages": [HumanMessage(text)], "steps": 0, "waiting": [], "handed_over": False},
             self.config,
             context=self.context,
         )

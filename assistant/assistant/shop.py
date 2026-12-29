@@ -66,3 +66,9 @@ class Shop:
             response = await client.get(f"{self.url}/api/refunds", headers=self.headers)
             response.raise_for_status()
             return {refund["id"]: refund for refund in response.json()}
+
+    async def hand_over(self, message: str) -> None:
+        """Shows the customer's own words to the shop's support lead."""
+        async with httpx.AsyncClient(timeout=10) as client:
+            response = await client.post(f"{self.url}/api/handovers", headers=self.headers, json={"message": message})
+            response.raise_for_status()
