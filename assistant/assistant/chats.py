@@ -31,7 +31,7 @@ class Chats:
             async def ask(sql: str) -> bool:
                 return (await (await connection.execute(sql, (number,))).fetchone())[0]
 
-            for _ in range(PATIENCE * 4):
+            for _ in range(int(PATIENCE * 4)):
                 if await ask("SELECT pg_try_advisory_lock(%s)"):
                     break
                 await asyncio.sleep(0.25)

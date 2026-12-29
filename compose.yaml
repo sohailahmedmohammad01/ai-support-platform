@@ -1,0 +1,27 @@
+# The databases. ./run.sh starts them together with the services.
+name: ai-support-platform
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: platform
+      POSTGRES_USER: platform
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?run ./run.sh once to create .env}
+    ports: ["127.0.0.1:${DB_PORT:-5440}:5432"]
+    volumes: [postgres:/var/lib/postgresql]
+    healthcheck: {test: [CMD-SHELL, pg_isready -U platform -d platform], interval: 2s, retries: 30}
+  redis:
+    image: redis:8-alpine
+    # Budgets must survive a restart.
+    command: redis-server --appendonly yes
+    ports: ["127.0.0.1:6379:6379"]
+    volumes: [redis:/data]
+    healthcheck: {test: [CMD, redis-cli, ping], interval: 2s, retries: 30}
+  qdrant:
+    image: qdrant/qdrant:v1.20.1
+    ports: ["127.0.0.1:6333:6333"]
+    volumes: [qdrant:/qdrant/storage]
+volumes:
+  postgres:
+  redis:
+  qdrant:
