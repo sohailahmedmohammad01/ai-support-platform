@@ -1,0 +1,20 @@
+[project]
+name = "assistant"
+version = "0.1.0"
+description = "The AI agent and document search of the support platform"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi",
+    "fastembed",
+    "langchain-mcp-adapters",
+    "langchain-openai",
+    "langgraph",
+    "langgraph-checkpoint-postgres",
+    "psycopg[binary,pool]",
+    "pyjwt",
+    "qdrant-client",
+    "uvicorn",
+]
+
+[tool.uv]
+package = false
