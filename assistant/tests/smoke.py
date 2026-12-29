@@ -1,4 +1,6 @@
-"""Asks the running platform real questions, with the real model. Run: ./run.sh, then ./run.sh smoke"""
+"""Asks the running platform real questions, with the real model. Run: ./run.sh, then ./run.sh smoke
+
+It needs fresh demo data (./run.sh reset), because an item can be refunded only once."""
 import os
 import sys
 import time

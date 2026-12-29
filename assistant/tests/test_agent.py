@@ -171,9 +171,14 @@ class AgentTests(unittest.TestCase):
     def test_the_shop_comes_from_the_token_and_not_from_the_ai(self):
         client = self.start(use("search_shop_rules", question="returns", shop="lamp-shop"), AIMessage("14 days."))
         self.send(client, "How long can I return tea?", headers=token(shop="tea-shop"))
-        self.assertEqual(FakeKnowledge.asked, [("tea-shop", "returns")])
+        self.assertEqual(FakeKnowledge.asked, [("tea-shop", "How long can I return tea?"), ("tea-shop", "returns")])
         self.assertEqual(self.models_for, ["tea-shop"])
         self.assertIn("Rules of tea-shop", self.model.seen[-1][-1].text)
+
+    def test_the_shops_rules_are_there_before_the_ai_answers(self):
+        client = self.start(AIMessage("14 days."))
+        self.send(client, "How long can I return tea?", headers=token(shop="tea-shop"))
+        self.assertIn("Rules of tea-shop", [m.text for m in self.model.seen[0] if isinstance(m, ToolMessage)][-1])
 
     def test_only_a_valid_customer_token_works(self):
         client = self.start()

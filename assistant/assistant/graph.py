@@ -1,8 +1,9 @@
 """The agent: think, use a tool, repeat, then pause if a person has to decide.
 
-    load orders -> think -> act -> think -> ... -> reply
+    look up -> think -> act -> think -> ... -> reply
     reply -> check it against the records -> (refund waiting?) -> wait for a person -> tell the customer
 """
+import asyncio
 import json
 import logging
 from collections.abc import Awaitable, Callable
@@ -17,8 +18,8 @@ from langgraph.runtime import Runtime
 from langgraph.types import interrupt
 
 from assistant.claims import read_claims
-from assistant.replies import is_true, read_reported
 from assistant.knowledge import Passage
+from assistant.replies import is_true, read_reported
 from assistant.shop import Shop
 
 log = logging.getLogger("uvicorn.error")
@@ -34,8 +35,8 @@ Rules:
 - The customer's orders are in the latest list_orders result. Never ask for an order number, and never \
 guess an order, item, date or amount.
 - For questions about the shop itself, such as its refund rules, delivery, payment, warranty or products, \
-call search_shop_rules first. Answer only with what it returns. If that doesn't answer the question, say \
-that you don't know. Never use what other shops usually do.
+answer only with the latest search_shop_rules result. If the answer isn't in it, call search_shop_rules again \
+with other words. If it still isn't there, say that you don't know. Never use what other shops usually do.
 - To use refund_item you need the item and the reason. If the customer didn't give a reason, ask for it. \
 If several items could match, ask which one.
 - If the customer asks for a refund or their money back, use action REQUEST. Don't ask them to confirm. \
@@ -86,12 +87,18 @@ def status(text: str) -> AIMessage:
 
 
 def build_graph(checkpointer):
-    async def load_orders(state: State, runtime: Runtime[Context]) -> State:
-        # Our code always does this first, because a small model often forgets to look.
-        call = {"name": "list_orders", "args": {}, "id": f"orders-{len(state['messages'])}"}
-        text = await runtime.context.shop.call("list_orders", {}, "")
-        return {"messages": [AIMessage("", tool_calls=[call]),
-                             ToolMessage(text, tool_call_id=call["id"], name="list_orders")]}
+    async def look_up(state: State, runtime: Runtime[Context]) -> State:
+        # Our code always does this first, because a small model often forgets to look and then makes up an answer.
+        number, question = len(state["messages"]), state["messages"][-1].text
+        orders, passages = await asyncio.gather(
+            runtime.context.shop.call("list_orders", {}, ""), runtime.context.search(question))
+        calls = [{"name": "list_orders", "args": {}, "id": f"orders-{number}"},
+                 {"name": SEARCH, "args": {"question": question}, "id": f"rules-{number}"}]
+        # Finding nothing here is normal: many messages are only about an order, or not in English.
+        rules = as_text(passages) if passages else "Nothing found for these words."
+        return {"messages": [AIMessage("", tool_calls=calls),
+                             ToolMessage(orders, tool_call_id=calls[0]["id"], name="list_orders"),
+                             ToolMessage(rules, tool_call_id=calls[1]["id"], name=SEARCH)]}
 
     async def think(state: State, runtime: Runtime[Context]) -> State:
         bound = runtime.context.model.bind_tools([*runtime.context.shop.schemas(), SEARCH_TOOL])
@@ -183,10 +190,10 @@ def build_graph(checkpointer):
         return "announce" if state.get("waiting") else END
 
     graph = StateGraph(State, context_schema=Context)
-    for node in (load_orders, think, act, check_reply, give_up, announce, wait_for_person):
+    for node in (look_up, think, act, check_reply, give_up, announce, wait_for_person):
         graph.add_node(node)
-    graph.add_edge(START, "load_orders")
-    graph.add_edge("load_orders", "think")
+    graph.add_edge(START, "look_up")
+    graph.add_edge("look_up", "think")
     graph.add_conditional_edges("think", after_think, ["act", "give_up", "check_reply"])
     graph.add_edge("act", "think")
     for node in ("check_reply", "give_up"):
