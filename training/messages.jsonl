@@ -259,3 +259,441 @@
 {"job": "other|German|0|0", "label": "other", "language": "German", "text": "Muss ich morgen aufstehen?"}
 {"job": "other|German|0|0", "label": "other", "language": "German", "text": "Wie sieht es mit dem Wetter morgen aus?"}
 {"job": "other|German|0|0", "label": "other", "language": "German", "text": "Wie lange brauchst du für den Kaffee?"}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Ich möchte den Kauf des Face Creams rückgängig machen, weil ich sie nicht benutzen wollte und nicht passen. Es war nicht mein Stil."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Kann ich den Kaffee-Tea zurückgeben? Ich habe ihn bestellt, aber er war schon verbraucht und ich hatte keine Zeit, ihn zu trinken."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Ich möchte die Kopfhörer zurückschicken, sie funktionieren nicht richtig. Ich habe sie gestern erhalten und sie nicht benutzt."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Ich will die Bücher zurück, es war ein Fehler, sie zu bestellen. Ich habe sie noch nicht gelesen und möchte sie nicht behalten."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Kann ich die Kaffeemaschine zurückgeben? Sie war nicht in der Größe, die ich bestellt habe, und ich brauche eine andere Größe."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Ich möchte das Kettchen zurücksenden, es war nicht das, was ich bestellt hatte. Ich habe es nicht genutzt und es ist nicht passend."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Ich will den Face Cream zurück, ich habe sie nicht benutzt und möchte den Betrag zurückerhalten. Es war eine falsche Wahl."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Ich möchte den Kaffee-Tea zurück, er ist nicht gut und ich will den Geld-zurück-Gutschein. Es war nicht mein Favorit."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Kann ich die Kopfhörer zurückgeben? Sie sind beschädigt, ich hatte sie gerade erhalten und sie wurden zerstört."}
+{"job": "refund|German|3|0", "label": "refund", "language": "German", "text": "Ich will die Bücher zurück, sie passen nicht zu mir. Ich habe sie nicht gelesen und möchte die Rückgabe beantragen."}
+{"job": "other|English|3|1", "label": "other", "language": "English", "text": "I'm trying to figure out how to make my own coffee beans at home, but the internet is confusing me. Maybe you know someone who has a blender?"}
+{"job": "other|English|3|1", "label": "other", "language": "English", "text": "Did you know that the moon is actually made of green cheese? I read that somewhere, but I can't remember where. Do you have a watch I can borrow?"}
+{"job": "other|English|3|1", "label": "other", "language": "English", "text": "My dog thinks he's a cat and keeps trying to climb the fridge. Should I get him a toy or just ignore him?"}
+{"job": "other|English|3|1", "label": "other", "language": "English", "text": "I've been learning Python and I'm stuck on a loop. Maybe I can use your kettle as a metaphor for infinite loops?"}
+{"job": "other|English|3|1", "label": "other", "language": "English", "text": "I heard that the best way to stay healthy is to run every day. Do you have running shoes that won't break?"}
+{"job": "other|English|3|1", "label": "other", "language": "English", "text": "\",\"Can you tell me about the history of the internet? I'm doing a homework project and need some interesting facts.\",\"\n\n\",\"I found a weird rock in my garden. Is it from the moon or just a normal rock? Maybe I can use your blender to test it.\""}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "hallo wo ist mein bestellung"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "wo ist mein bestellung"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "kannst du sagen wo ist mein produkt"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "mein bestellung kommt wann"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "was hab ich bestellt"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "kannst du sagen was ich bestellt habe"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "wann kommt mein bestellung"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "mein bestellung ist noch nicht da"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "was ist der status von meinem bestellung"}
+{"job": "order|German|2|0", "label": "order", "language": "German", "text": "wie sieht der status aus von meiner bestellung"}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero devolver estos auriculares porque no me gustan los sonidos que producen. Lo hice porque no me sirvieron para mis necesidades de audio. No me entusiasmaron."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero reembolsar el dinero del libro que recibí, porque no me convenció el contenido. Lo compré por curiosidad, pero no me gustó el estilo del autor."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero devolver este reloj porque no me queda bien. Me lo compré por error al elegir el tamaño. Lo devuelvo porque no me sienta bien en el brazo."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero hacer una devolución del té que recibí, porque no me gustó el sabor. Lo pedí por recomendación, pero no me satisface el sabor."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero reembolsar los headphones porque no me funcionan bien. Los recibí en mal estado y no me sirven para escuchar música."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero devolver esta muñeca porque no me gusta el diseño. La compré por error al seleccionar el modelo. No me representa lo que buscaba."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero hacer una devolución del libro porque no me interesó la temática. Lo compré por promoción, pero no me gustó el contenido."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero reembolsar este reloj porque no me queda bien. Me lo compré por error al elegir el tamaño. No me sienta bien en el brazo."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero devolver los auriculares porque no me funcionan. Los recibí dañados y no me sirven para usarlos. No me convencieron."}
+{"job": "refund|Spanish|3|0", "label": "refund", "language": "Spanish", "text": "Quiero hacer una devolución del té porque no me gustó el sabor. Lo pedí por recomendación, pero no me satisface el sabor."}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Wo ist mein Paket?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Kannst du sagen, wann die Kaffeemaschine kommt?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Wie sieht der Status der Winterjacke aus?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Wann kommt die Lieferung?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Was ist mit meiner Bestellung?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Wie ist der Stand der Bestellung?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Wann erhalte ich die Laufschuhe?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Wo ist mein Lieferung?"}
+{"job": "order|German|0|0", "label": "order", "language": "German", "text": "Wie sieht es mit der Lieferung aus?"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "quiero mi dinero de vuelta por el termo que llego roto"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "no quiero los zapatos de running porque no me quedan bien y ya los uso"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "devuelve el dinero por la lampara de escritorio no funciona"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "ya me lleve la mochila y no me sirve por favor me devuelvan lo que pago"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "no me sirve el té que compre es muy amargo y no lo quiero"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "me devuelvan el dinero por la olla que llego con daños"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "no quiero los zapatos de running no me caben y ya no los puedo usar"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "devuelve el dinero por la lampara de mesa no enciende"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "ya me lleve el termo pero no me gusta y quiero devolverlo"}
+{"job": "refund|Spanish|2|0", "label": "refund", "language": "Spanish", "text": "no me sirve el té que compre es muy malo y quiero el reembolso"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "Where is my order? I need to know now!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "When is my tea going to arrive? I’ve been waiting forever!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "What did I buy? I can’t find the receipt!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "I’m so angry my desk lamp hasn’t arrived yet!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "Why hasn’t my running shoes been delivered? I need them for a race!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "Where’s my order? I’ve been waiting for weeks!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "What’s the status of my curtains? I need them for tomorrow!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "When is my watch going to come? I’ve paid and waited!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "I want to know where my order is! I’m not waiting anymore!"}
+{"job": "order|English|1|0", "label": "order", "language": "English", "text": "What’s the status of my running shoes? I need them now!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "Why is there no one online? I've been waiting for 20 minutes!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "This chat is useless, I need a real person now!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "Where's the customer service? I'm not waiting forever!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "I've tried talking to the bot for 15 minutes, I want a human!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "I need help with my order, but no one is responding!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "This is the third time I've tried to get a reply, I'm done waiting!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "I want to speak to someone, not a robot!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "I'm angry because I can't get through to a live agent!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "Why isn't there any human support available?!"}
+{"job": "person|English|1|1", "label": "person", "language": "English", "text": "I'm not going to wait any longer, I need a real person now!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "I need to talk to someone right now, this is ridiculous!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "Why is no one answering? I’ve been waiting for 20 minutes!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "This chatbot is useless, where is the human?"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "I want to speak to a real person, not some AI!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "My order is missing and I’ve been waiting forever, someone help me!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "I’m not waiting for another bot, I want a live person!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "Why is this so slow? I’m getting frustrated!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "I need to cancel my order and I can’t even get through!"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "I’ve tried everything and still no human, what’s going on?"}
+{"job": "person|English|1|0", "label": "person", "language": "English", "text": "This is the third time I’ve tried to contact you, I’m done waiting!"}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Sabes si en tu tienda venden cuadernos de dibujo? Me gustaría comprar uno para mi hermano que estudia arte. Si no tienes, ¿me podrías recomendar uno en internet? Gracias."}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Tienes algún consejo para mejorar mi código en Python? No sé por qué no funciona bien. Me gustaría que me ayudaras a encontrar el error."}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Has oído hablar del nuevo partido de fútbol que se juega el fin de semana? Me encantaría ir pero no tengo coche. ¿Alguien va a ir conmigo?"}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Me podrías decir qué opinas sobre el nuevo gobierno? Me interesa mucho lo que piensan las personas sobre los cambios recientes. ¿Crees que será buena idea?"}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Sabes si hay algún buen bar en la zona donde vendes productos? Estoy buscando un lugar para cenar después de trabajar. Si tienes recomendación, me encantaría escucharla."}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Tienes alguna sugerencia para estudiar para el examen de matemáticas? Me siento muy estresado porque tengo que presentarlo pronto y no sé cómo prepararme bien."}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Has visto el nuevo podcast que salió esta semana? Me encanta escuchar cosas interesantes por la noche. ¿Lo tienes en tu lista de reproducción?"}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Me podrías decir cuál es el mejor lugar para comprar una taza de té en la ciudad? Yo siempre busco cosas pequeñas pero útiles. ¡Si tienes recomendación, genial!"}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Sabes si el nuevo modelo de auriculares que tienes es compatible con mi iPhone? Me gustaría probarlos pero no quiero que se dañen por compatibilidad."}
+{"job": "other|Spanish|3|0", "label": "other", "language": "Spanish", "text": "¿Has leído algo interesante sobre la historia de los países de América Latina? Me encanta aprender sobre diferentes culturas y cómo se formaron los países actuales."}
+{"job": "other|Hinglish|4|0", "label": "other", "language": "Hinglish", "text": "Kya aapne naye pados mein kuch kha liya?"}
+{"job": "other|Hinglish|4|0", "label": "other", "language": "Hinglish", "text": "Kya aapne aaj ki raat ko aisa kuch kiya jo aapko napat lag raha ho?"}
+{"job": "other|Hinglish|4|0", "label": "other", "language": "Hinglish", "text": "Kya aapne kuch newss sun liya?"}
+{"job": "other|Hinglish|4|0", "label": "other", "language": "Hinglish", "text": "Kya aapne kuch kha liya jo aapko napat lag raha ho?"}
+{"job": "other|Hinglish|4|0", "label": "other", "language": "Hinglish", "text": "Kya aapne kuch code kiya jo aapko napat lag raha ho?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Kya mera order status hai?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Mera winter jacket kahan hai?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Kya mera blender aagaya?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Mera order kab aayega?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Kya mera backpack pahuch gaya?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Mera order status kya hai?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Mera kettle kahan hai?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Kya mera order abhi bache?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Mera order kab milega?"}
+{"job": "order|Hinglish|0|0", "label": "order", "language": "Hinglish", "text": "Kya mera order received hai?"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "como se hace el cambio de producto si no me gusta el color de la lampara de mesa"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "puedo pagar con tarjeta de credito aqui o solo efectivo"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "cuanto tiempo tengo para devolver el abrigo de invierno si no me llega bien"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "tiene garantia el auriculares que venden aqui o no"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "que pasa si el producto que me llega no es como lo describen"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "cuesta mucho enviar el jabon facial por correo"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "puedo hacer un cambio de producto sin motivo especifico"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "como funciona el sistema de devoluciones aqui"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "tiene costo de envio para los productos como el cafe"}
+{"job": "policy|Spanish|2|0", "label": "policy", "language": "Spanish", "text": "que condiciones tengo si quiero cambiar la lampara de mesa por otra"}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I want a refund for the desk lamp I ordered. It arrived broken and didn't work. I need my money back because it's not functional and I can't use it."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I'm returning the headphones I bought. They have static noise and don't sound good. I want a refund since they don't meet the quality I expected."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I need to get a refund for the toy I received. It was defective and didn't work properly. I can't use it as intended, so I want my money back."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I want to return the watch I ordered. It doesn't match the description and has a broken strap. I can't use it and want my money back."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I'm requesting a refund for the chair I bought. It's uncomfortable and doesn't support my back. I can't use it as intended, so I want my money back."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I want a refund for the desk lamp I received. It arrived damaged and doesn't light up. I need my money back because it's not usable."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I'm returning the headphones I ordered. They have poor sound quality and don't work well. I want a refund since they don't function properly."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I need to get a refund for the watch I bought. It's not working and the battery is dead. I can't use it and want my money back."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I'm returning the toy I received. It's broken and doesn't operate as described. I want a refund because it's not functional."}
+{"job": "refund|English|3|1", "label": "refund", "language": "English", "text": "I want to return the chair I ordered. It's uncomfortable and doesn't fit my space. I can't use it and need a refund."}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¡No me digas que no tienes WhatsApp! ¿Cuándo me vas a responder? ¿Es que no tienes ni un minuto?"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Por qué no me mandas el link del producto? ¿Es que no sabes qué es un botón?"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Ya no tienes más stock de esa chaqueta de invierno? ¡Me la quería comprar desde hace semanas!"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Por qué no me contestas? ¿Es que no te importa que esté aquí esperando?"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Es que no tienes ni idea de lo que haces? ¡Quiero saber si esa lámpara de escritorio funciona o no!"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Cuánto tiempo más esperaré? ¡No me hagas perder más tiempo!"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Por qué no me dices si el teléfono está en stock? ¡No es tanto pedir!"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Es que no tienes personal en el chat? ¿Qué es esto, un juego?"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿No puedes darme una respuesta clara? ¡Estoy harto de esto!"}
+{"job": "other|Spanish|1|0", "label": "other", "language": "Spanish", "text": "¿Por qué no me mandas el enlace del producto? ¡No sé qué hacer sin él!"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "I was wondering if you have any advice on keeping plants alive during a long trip?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "Could you recommend a quiet spot in your store for someone who works from home?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "I've been trying to figure out how to make my own tea blends, any tips?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "Do you know where I might find a good place to practice coding in peace?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "I've been curious about how to set up a small home office—any suggestions?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "I've been thinking about upgrading my headphones, do you have any recommendations?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "Is there a way to make my kitchen more efficient with some of your products?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "I heard there's a new café opening nearby, do you know anything about it?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "Would you happen to know a good way to keep my curtains from getting dusty?"}
+{"job": "other|English|4|1", "label": "other", "language": "English", "text": "I'm trying to organize my workspace, do you have any tips for that?"}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I want refund for my headphones, they are not working properly, I received them yesterday, packaging was damaged, but I don't need the product anymore."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I bought a blender last week, it's not working, I tried to return it, but the shop is not responding, I need money back quickly."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I want to return my running shoes, they are too big, I ordered the wrong size, I need refund asap, I can't use them."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I received a chair, but it's broken, I tried to contact support, they said nothing, I want my money back immediately."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I bought tea online, but it's not good, I can't drink it, I want refund, I don't need the product anymore."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I want to return my headphones, they are not working, I tried to return them, but no response, I need money back now."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I ordered a chair, but it's not as described, it's not comfortable, I want refund, I can't use it."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I bought a blender, but it's not working, I tried to return, but they refused, I need my money back."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I want to return my running shoes, they are too small, I ordered wrong size, I need refund quickly."}
+{"job": "refund|Hinglish|3|0", "label": "refund", "language": "Hinglish", "text": "I received tea, but it's not good, I can't use it, I want refund, I don't need the product anymore."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "I need to speak to a real person, not this chatbot. My order for the winter jacket is missing and I've been waiting for days."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "Can I talk to someone? I sent a toy back and haven't gotten a response. This is getting frustrating."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "Please connect me with a human. I'm trying to return a backpack and the system is unresponsive."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "I want to speak to a live agent. My blender broke and I need help. This chat is useless."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "I need to talk to a person. My kettle arrived damaged and no one is answering my messages."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "Can I get a real person? I've tried to contact about my winter jacket and it's been hours."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "I'm not getting through to anyone. My toy was delayed and I'm very upset about the service."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "Please, I want to speak to a human. My backpack is missing and I need immediate help."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "I'm frustrated. My blender is broken and no one is responding. Please connect me to a live person."}
+{"job": "person|English|3|1", "label": "person", "language": "English", "text": "I need to talk to someone. My kettle is faulty and the chat bot isn't helping at all."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Hey, I need a human, not a bot. My order for face cream is stuck in transit."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Kettle is broken, and chat bot is useless. Please help me, I need a real person."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Please send a human. My winter jacket is missing one button and I'm frustrated."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Face cream not working, and the bot is not helping. Need a live person now."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Chat bot is not responding. I want to talk to a human about my chair delivery issue."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "My chair arrived damaged. Can't talk to bot, need a real person to resolve this."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Winter jacket is not warm, and the bot is not helping. Please connect me to a human."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Tea order not delivered. Please send a human to check what's going on."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Bot is not working, I want to talk to a human about my face cream problem."}
+{"job": "person|Hinglish|3|0", "label": "person", "language": "Hinglish", "text": "Kettle broken and no response from bot. Please connect me to a real person."}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Wo ist mein Paket? Ich warte schon eine Woche!"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Meine Bestellung ist noch nicht da, was ist los?"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Was hab ich bestellt? Ich kann mich nicht erinnern."}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Ich will wissen, was mit meinem Bestellung los ist!"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Wo ist meine Winterjacke? Das ist schon zu spät!"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Was ist der Status meiner Bestellung? Ich bin verzweifelt!"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Meine Kopfhörer sind noch nicht angekommen, warum?"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Ich brauche eine Antwort, sonst rufe ich den Kundenservice an!"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Warum ist mein Kettle noch nicht da? Ich habe es bestellt!"}
+{"job": "order|German|1|0", "label": "order", "language": "German", "text": "Ich kann nicht länger warten, wo ist mein Watch?"}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "I want to return the winter jacket I ordered last week. It doesn’t fit and the color is different from the photo."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "Can I get a refund for the phone case? It arrived damaged and the packaging was torn."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "I’m returning the kettle because it’s not working properly and the delivery was delayed."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "I need a refund for the toy. It broke after one use and the description said it’s durable."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "I want to return the chair I bought. It’s uncomfortable and the size is wrong for my room."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "Please refund me for the winter jacket. It’s not the right size and I can’t use it as intended."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "I’m returning the phone case because it doesn’t match my phone and the color is off."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "I want to return the kettle. It arrived broken and the customer service didn’t help."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "Can I get a refund for the toy? It’s not suitable for my child and I need to return it quickly."}
+{"job": "refund|English|3|0", "label": "refund", "language": "English", "text": "I need to return the chair because it’s not sturdy and the delivery was late."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I recently purchased a toy and would like to request a refund, as it didn't quite meet my expectations."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I'm reaching out regarding the face cream I ordered. I think it might not be the right fit for my skin type."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I'm wondering if there's an option to return the running shoes I bought, since they didn't feel quite right when I tried them on."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I've received the blender and would like to ask about a refund, as it didn't function as described."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I'm writing to inquire about returning the phone case I ordered, as it arrived slightly damaged."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I'm looking to get a refund for the toy I received, as it didn't seem to be in good condition."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I'm not sure if I made the right choice with the face cream, so I wanted to ask about returning it."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I have the running shoes and I'm considering returning them, as they don't feel comfortable for my needs."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I would like to request a refund for the phone case, since it didn't match the description."}
+{"job": "refund|English|4|0", "label": "refund", "language": "English", "text": "I'm unsure if the blender will work well for my kitchen, so I wanted to check if I can return it."}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "Could you let me know the general policy on returning items if they don't meet expectations?"}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "I was wondering if there's a time limit for exchanging products that aren’t suitable."}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "Does the shop have any guidelines about the conditions under which a product can be returned?"}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "I’m curious about the process for returning a winter jacket if it doesn’t fit as expected."}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "Is there a specific period within which I can return a product for a refund?"}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "Could you share the rules regarding the return of items that are not as described?"}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "What are the typical conditions for returning a phone case that doesn’t meet the expected quality?"}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "I’d like to know about the return policy for face cream if it doesn’t work as intended."}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "Are there any restrictions on returning a backpack if it doesn’t fit the description?"}
+{"job": "policy|English|4|0", "label": "policy", "language": "English", "text": "What’s the general policy on returns if the product isn’t what was expected?"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Mera phone case 3 days se arrive nahi hua, refund karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Kya hua hai? Mera backpack 10 days se nahi aaya, return karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Dekho, meri tea 2 days se pahuch nahi rahi, refund karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Kya karo? Mera chair 5 days se nahi aaya, return karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Mujhe pata hai, meri curtains 7 days se nahi aayi, refund karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Phir kya hua? Mera phone case kahan hai, return karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Mujhe khatarnak lag raha hai, meri tea nahi aayi, refund karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Kya hua hai? Mera backpack 8 days se nahi aaya, return karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Ab kya karte ho? Mera chair nahi aaya, refund karo"}
+{"job": "refund|Hinglish|1|0", "label": "refund", "language": "Hinglish", "text": "Mujhe pata hai, meri curtains 6 days se nahi aayi, return karo"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "plz help me i cant find my order"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "my backpack is broken and no one is replying"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "can someone please check this order"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "the desk lamp is not working and no response"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "i need a human not a bot"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "this toy is missing parts and no one is helping"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "book is not delivered and no one is answering"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "running shoes are not arriving and no support"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "please someone talk to me"}
+{"job": "person|Hinglish|2|0", "label": "person", "language": "Hinglish", "text": "this chat is not working and no one is here"}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "Can I return the tea I bought if it's not to my liking? I'm not sure about the return policy."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "Do you offer free delivery for orders over a certain amount? I'm looking at buying a blender."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "What payment methods do you accept? I'm considering buying a toy for my child."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "How long do I have to return a chair if it doesn't fit? I need to know before ordering."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "Is there a warranty on the headphones I saw? I want to make sure I'm covered."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "What are the return rules for items like tea? I might need to exchange it."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "Do you charge for returns? I'm thinking about getting a blender."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "Can I return a toy if it's not the right size? I want to check the return policy."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "What's your delivery time like? I'm interested in ordering a chair."}
+{"job": "policy|English|3|1", "label": "policy", "language": "English", "text": "Are there any restrictions on returning a blender? I want to be clear before purchasing."}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich bin mir nicht sicher, ob der Artikel ganz meiner Erwartung entspricht"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Vielleicht könnte ich den Artikel zurückgeben, da ich mir nicht sicher bin, ob er gut zu mir passt"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich habe das Produkt erhalten, aber es hat nicht ganz die Qualität, die ich erwartet habe"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich habe den Artikel gekauft, aber ich glaube, ich habe die falsche Größe gewählt"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich bin nicht vollständig zufrieden mit dem Artikel, vielleicht könnte ich ihn zurückgeben"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich habe das Produkt erhalten, aber es ist nicht so wie beschrieben"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich habe den Artikel bestellt, aber ich denke, ich benötige eine andere Variante"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich habe den Artikel bereits erhalten, aber ich würde gerne etwas anderes bestellen"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich denke, ich habe das falsche Produkt bestellt und würde es gerne zurückgeben"}
+{"job": "refund|German|4|0", "label": "refund", "language": "German", "text": "Ich habe das Produkt erhalten, aber es passt nicht ganz zu meinen Bedürfnissen"}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "Me gustaría preguntar si es posible realizar una devolución por el artículo que adquirí recientemente."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "Tengo una duda sobre el producto que compré, y me gustaría saber si puedo cambiarlo o obtener un reembolso."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "He recibido el producto y, tras usarlo, me gustaría devolverlo por la razón X."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "Quisiera pedir información sobre las opciones de devolución para el artículo que tengo en mi casa."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "He tenido un problema con el producto que adquirí y me gustaría saber si puedo hacer una devolución."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "Me gustaría saber si existe la posibilidad de devolver el artículo que compré hace unos días."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "Tengo un artículo que ya recibí, pero no me convence tanto y me gustaría conocer las opciones de reembolso."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "Me gustaría solicitar información sobre el proceso de devolución del producto que ya tengo en mi posesión."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "He recibido el artículo, pero no me parece adecuado y me gustaría poder devolverlo."}
+{"job": "refund|Spanish|4|0", "label": "refund", "language": "Spanish", "text": "Tengo el producto en mi hogar, pero no estoy satisfecho y me gustaría saber si puedo realizar una devolución."}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "Why is the kettle still broken? I need it for my tea!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "Can you tell me how to fix my running shoes? I'm in a hurry!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "This blender is louder than my neighbor's party! What's wrong with it?"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "I need advice on how to study for my exam, not your stupid desk lamp!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "Where is my tea? I've been waiting for hours!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "I don't care about your rules, just tell me why my kettle isn't working!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "How do I code a simple app? I'm not asking about your products!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "Why is the internet so slow? Can't even load your website!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "I need help with my homework, not your useless products!"}
+{"job": "other|English|1|1", "label": "other", "language": "English", "text": "What's the point of a desk lamp if it's broken? I'm not buying another one!"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "¿Podría ayudarme un humano?"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "No responde nadie, ¿quién está ahí?"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "Quiero hablar con alguien, no con un chatbot"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "Tengo un problema con el producto, alguien debe ayudarme"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "No entiendo, ¿dónde está el soporte?"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "¿Hay alguien disponible?"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "No me atienden, alguien debe estar"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "Quiero un humano, no un robot"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "No funciona, alguien debe resolverlo"}
+{"job": "person|Spanish|0|0", "label": "person", "language": "Spanish", "text": "Me siento ignorado, ¿quién me atiende?"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Kann ich bitte einen Menschen sprechen?"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Der Chat ist tot, bitte helfen!"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Ist da jemand?"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Warum antwortet keiner?"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Muss ich wirklich auf einen Bot warten?"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Wann kommt endlich jemand?"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Mein Problem ist dringend!"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Kann ich keinen Support mehr bekommen?"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Der Bot hilft nicht, bitte wechseln!"}
+{"job": "person|German|0|0", "label": "person", "language": "German", "text": "Kein Mensch im Chat, was soll ich machen?"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "can i ask something about the blender"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "why is the sky blue today"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "do u know how to fix my laptop"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "i have a question about the desk lamp"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "can someone help me with my homework"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "what is the best way to learn coding"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "i found a cool new song today"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "do u have any advice for me"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "i want to know more about the backpack"}
+{"job": "other|German|2|0", "label": "other", "language": "German", "text": "can i talk about something else"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "Where's the live chat?"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "This bot is useless, talk to someone"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "I need help, not a robot"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "Why is there no human here?"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "Can't find a real person, please"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "This isn't working, need a human"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "I want to speak to someone, now"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "Why is everything automated?"}
+{"job": "person|English|0|1", "label": "person", "language": "English", "text": "Please, just let me talk to a person"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "i want my money back for the face cream i ordered it was too thick and smells bad"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "can i return the running shoes i got they are too small and i cant wear them"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "i need a refund for the backpack it broke after one use and it wasnt worth the price"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "return the watch i bought it wasnt working and the battery is dead"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "give me a refund for the tea it was expired and the packaging was torn"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "i want to return the face cream it made my face really itchy and red"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "can i get my money back for the running shoes they are not comfortable at all"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "return the backpack it wasnt the right size and i need something smaller"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "i need a refund for the tea it wasnt hot when i received it and it was cold"}
+{"job": "refund|English|2|0", "label": "refund", "language": "English", "text": "i want to return the watch it wasnt the right color and i changed my mind"}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Cuándo se puede devolver un producto? ¡No aguanto más este retraso!"}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Qué métodos de pago acepta la tienda? No entiendo por qué no me respondieron antes."}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Cuánto cuesta enviar un teléfono case? Ya me estoy cansando de esperar."}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Qué garantía tiene el escritorio de luz? No me digan que es solo 30 días."}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Puedo devolver un juguete si no me gusta? ¡No me digan que no!"}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Cuánto tiempo tengo para devolver una silla? ¡No me digan que es solo 7 días!"}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Qué pasa si el producto llega dañado? ¡No me digan que no tienen política!"}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Cuánto cuesta la devolución de unos zapatos de running? ¡No me digan que es 50 euros!"}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Qué normas tienen sobre los envíos? ¡No puedo esperar más!"}
+{"job": "policy|Spanish|1|0", "label": "policy", "language": "Spanish", "text": "¿Puedo pagar con tarjeta de crédito? ¡No me digan que no lo aceptan!"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "Could you let me know if someone is available to assist with my order?"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "I was hoping to get some help with the return process, if possible."}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "I noticed the product arrived a bit late, would it be possible to check on that?"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "Is there a way to speak with a representative about the item I purchased?"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "I was looking for some guidance on the product details, could you help with that?"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "I’m trying to reach someone to clarify the payment method I used, if that’s okay."}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "Would it be possible to connect with a person regarding my account information?"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "I’m a bit confused about the product description, could you clarify it for me?"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "I wanted to mention that the delivery time was longer than expected, is there anything you can do?"}
+{"job": "person|English|4|1", "label": "person", "language": "English", "text": "I’m hoping to get in touch with a support person about my recent purchase."}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "Could you let me know if there are any specific guidelines regarding returns?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "I was wondering if you have any information on delivery charges for orders?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "I’d like to check if there are any terms related to the warranty for products like a backpack?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "Do you have any details about the payment options available for items such as a book?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "I’m curious if there are any policies in place about returning items like a face cream?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "Could you clarify the return policy for products such as a chair?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "I’d appreciate it if you could share any information about the delivery costs for tea orders?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "Is there any information you can provide about the warranty terms for a backpack?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "I was wondering if there are any specific rules regarding returns for a book?"}
+{"job": "policy|English|4|1", "label": "policy", "language": "English", "text": "Could you let me know about the payment methods available for purchasing a face cream?"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "Quiero mi dinero de la camiseta que no me quedó bien"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "Quité el producto pero quiero reembolso"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "No me sirve el horno, quiero devolverlo"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "El abrigo es muy pequeño, devuelvan el dinero"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "No me gustan las cortinas, quito el pedido"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "Me llegó el reloj roto, quiero devolución"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "No me sirve el café eléctrico, no lo quiero"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "El sofá no es como lo mostraron, devuelvan"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "No me sirve el cuadro, quiero reembolso"}
+{"job": "refund|Spanish|0|0", "label": "refund", "language": "Spanish", "text": "La camiseta es de otro color, no la quiero"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "Did you know penguins can’t fly? 🐧"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "How do I fix this coding error? 🙄"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "Hey, is tea available? ☕"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "Should I trust this news article? 🤔"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "Can you recommend a good desk lamp? 💡"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "Why is my homework taking forever? 📚"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "I found a toy in the park, what should I do? 🧸"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "Do you know any good podcasts? 🎧"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "How do I stop my cat from knocking things over? 🐱"}
+{"job": "other|English|0|1", "label": "other", "language": "English", "text": "Is it true that jellyfish are jelly? 🐙"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "Hey, can I return a kettle if it's broken? How long is the return period? Do you charge for return shipping?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "What's the warranty on a desk lamp? How many years? Is it covered under the return policy?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "Can I pay with credit card for a winter jacket? Are all payment methods allowed here?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "How much does delivery cost for a chair? Do you charge extra for international shipping?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "Is there a return policy for tea products? How long can I return them after delivery?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "Do you offer warranty on a kettle? How long is it valid for?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "Can I get a refund for a winter jacket if I change my mind? How long is the return period?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "What are the payment options for a desk lamp? Are there any extra fees?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "How long do I have to return a chair? Is there a time limit?"}
+{"job": "policy|Hinglish|3|0", "label": "policy", "language": "Hinglish", "text": "What's the return policy for tea? Do I need to provide proof of purchase?"}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Need refund for face cream, it’s expired."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Can’t use winter jacket, too big."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Return book, wrong edition."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Kettle arrived broken, please refund."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Want refund for chair, not sturdy."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Return face cream, skin is burning."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Kettle doesn’t work, send money back."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Winter jacket has tear, need exchange."}
+{"job": "refund|English|0|1", "label": "refund", "language": "English", "text": "Chair is unstable, send back money."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "Quiero hablar con un humano, no con un chatbot. Mi pedido del blender no ha llegado y estoy preocupado."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "No me gusta el servicio automático, quiero un asesor humano. Compré un libro y no me han contestado."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "Por favor, ¿podría un humano atenderme? Tengo un problema con la cara cream que recibí."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "No puedo resolver mi problema con el chat. Quiero hablar con un humano sobre mi toy."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "Mi consulta no ha sido respondida. Necesito un humano para ayudarme con el asiento de la silla."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "Quiero un humano, no un bot. Mi producto, una silla, no llegó en el tiempo esperado."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "No me responde nadie. Quiero un asesor humano sobre mi compra de una cara cream."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "No me gusta el chat, por favor, alguien humano. Mi libro no llegó y no me lo explican."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "Me aburro de esperar. Quiero hablar con un humano sobre mi toy que no funciona."}
+{"job": "person|Spanish|3|0", "label": "person", "language": "Spanish", "text": "No me atienden. Por favor, alguien humano. Mi silla no llegó y necesito resolverlo."}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "hola me llamo maria y quiero saber si tienes un libro de cocina aqui porque tengo que hacer un proyecto de cocina para la escuela y no se donde encontrar uno"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "como se llama el libro que tienes aqui que es sobre programacion en python porque mi hermano esta haciendo un proyecto y no entiende nada"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "hola tengo un problema con mi codigo y no se porque no funciona puede alguien ayudarme porfavor no se nada de programacion"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "ayer vi una noticia sobre el clima y me pregunto si tienes algun libro sobre cambio climatico aqui para leer"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "me gusta correr y estoy buscando unos running shoes pero no se donde encontrar uno que sea bueno para correr y no me lastite las rodillas"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "tienes algun libro de historia romana aqui porque necesito leer algo para mi clase de historia y no se donde encontrar uno"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "estoy haciendo un proyecto de ciencias y necesito un libro de biologia pero no se si tienes alguno aqui"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "hola me gustaria saber si tienes un libro de filosofia porque tengo que leer algo para un examen y no se donde encontrar uno"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "como se llama ese libro que tienes aqui que es sobre astronomia porque me encanta ese tema y quiero leerlo"}
+{"job": "other|Spanish|2|0", "label": "other", "language": "Spanish", "text": "estoy buscando un libro de matematicas para practicar pero no se si tienes alguno aqui que sea facil de entender"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Sabes qué hora es?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Cómo hago para que mi gato deje de ladrar?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Me ayudas a resolver este error de código?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Qué te parece este artículo de teoría cuántica?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Tienes recomendación de té para dormir mejor?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Qué opinas de la nueva ley de educación?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Puedes recomendarme una silla cómoda?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Has leído algo interesante últimamente?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Cuál es tu opinión sobre el clima?"}
+{"job": "other|Spanish|0|0", "label": "other", "language": "Spanish", "text": "¿Sabes cómo funciona un horno de microondas?"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "ich habe das produkt gekauft und es passt nicht mehr"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "ich will mei geld zurueck weil der teppich schimmelig ist"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "kann ich das headset zurueckgeben weil es nicht funktioniert"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "die teetassen sind beschmutzt und ich will sie zurueck"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "das watch case ist beschae.digt und ich will geld zurueck"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "ich hab das toy gekauft aber es ist zerbrochen"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "die headphones funktionieren nicht und ich will sie zurueck"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "das tea passt nicht zu meiner kaffeemaschine"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "ich will mei geld zurueck weil das phone case beschae.digt ist"}
+{"job": "refund|German|2|0", "label": "refund", "language": "German", "text": "das produkt ist nicht wie beschrieben und ich will es zurueck"}
