@@ -80,6 +80,19 @@ class OrdersTests {
     }
 
     @Test
+    void thePageShowsOnlyTheCustomersOwnOrders() throws Exception {
+        assertThat(pageOrders(ben)).contains("Coffee grinder").doesNotContain("Wireless headphones");
+        assertThat(pageOrders(teaAisha)).contains("Jasmine tea").doesNotContain("Wireless headphones");
+        mvc.perform(get("/api/orders").header("Authorization", "Bearer " + lead)).andExpect(status().isForbidden());
+        mvc.perform(get("/api/orders")).andExpect(status().isUnauthorized());
+    }
+
+    private String pageOrders(String token) throws Exception {
+        return mvc.perform(get("/api/orders").header("Authorization", "Bearer " + token))
+                .andExpect(status().isOk()).andReturn().getResponse().getContentAsString();
+    }
+
+    @Test
     void someoneElsesItemLooksLikeItDoesNotExist() throws Exception {
         JsonNode others = refund(ben, "REQUEST", "1001", "1001-1", "DAMAGED");
         JsonNode missing = refund(ben, "REQUEST", "9999", "9999-1", "DAMAGED");

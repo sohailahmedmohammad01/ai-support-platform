@@ -7,60 +7,124 @@
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
-<body>
-  <main>
-    <h1 id="shop-name">AI Support Platform</h1>
-    <p class="intro">Ask about an order, a refund or the shop's rules. A person approves every refund. The shops, orders and money are made up.</p>
-
-    <form id="login">
-      <label>Sign in as
-        <select id="username" autocomplete="username">
-          <optgroup label="Lumen Store">
-            <option value="lamp-shop/aisha">Aisha (customer)</option>
-            <option value="lamp-shop/ben">Ben (customer)</option>
-            <option value="lamp-shop/lead">Support lead</option>
-          </optgroup>
-          <optgroup label="Tea House">
-            <option value="tea-shop/aisha">Aisha (customer)</option>
-            <option value="tea-shop/lead">Support lead</option>
-          </optgroup>
-        </select>
-      </label>
-      <label>Password
-        <input id="password" type="password" autocomplete="current-password" required>
-      </label>
-      <button>Sign in</button>
-    </form>
-
-    <div id="bar" class="bar" hidden>
-      <span>Signed in as <strong id="who"></strong></span>
-      <span>
-        <button id="new-chat" type="button" class="quiet">New chat</button>
+<body data-shop="lamp-shop">
+  <header class="banner">
+    <div class="wide">
+      <div class="names">
+        <p id="kicker">AI Support Platform</p>
+        <h1 id="shop-name">Two shops, one system</h1>
+        <p id="tagline">Pick a shop and see its support desk. Each one has its own rules, orders and look.</p>
+      </div>
+      <div id="bar" class="bar" hidden>
+        <span>Signed in as <strong id="who"></strong></span>
         <button id="logout" type="button" class="quiet">Sign out</button>
-      </span>
+      </div>
+      <!-- The shop's sign. It moves while the assistant is working. -->
+      <svg class="sign lamp" viewBox="0 0 220 180" aria-hidden="true">
+        <defs>
+          <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffc75a" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#ffc75a" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path class="glow" d="M76 84 L144 84 L214 180 L6 180 Z" fill="url(#light)"/>
+        <path class="cord" d="M110 0 V40"/>
+        <path class="shade" d="M96 40 H124 L146 84 H74 Z"/>
+        <circle class="bulb" cx="110" cy="87" r="10"/>
+      </svg>
+      <svg class="sign tea" viewBox="0 0 220 180" aria-hidden="true">
+        <path class="steam" d="M96 66 C84 50 108 42 96 24"/>
+        <path class="steam" d="M116 66 C104 50 128 42 116 24"/>
+        <path class="steam" d="M136 66 C124 50 148 42 136 24"/>
+        <path class="cup" d="M66 80 H166 C166 122 148 146 116 146 C84 146 66 122 66 80 Z"/>
+        <path class="handle" d="M164 92 C194 88 192 126 154 126"/>
+        <path class="saucer" d="M48 156 H184"/>
+      </svg>
+    </div>
+  </header>
+
+  <main class="wide">
+    <p id="message" role="status"></p>
+
+    <div id="entrance" class="entrance">
+    <form id="login">
+      <fieldset class="shops">
+        <legend>Choose a shop</legend>
+        <label class="card"><input type="radio" name="shop" value="lamp-shop" checked>
+          <span class="swatch lamp-swatch"></span>
+          <span><strong>Lumen Store</strong><small>Lamps, electronics and clothes</small></span></label>
+        <label class="card"><input type="radio" name="shop" value="tea-shop">
+          <span class="swatch tea-swatch"></span>
+          <span><strong>Tea House</strong><small>Teas, pots and cups</small></span></label>
+      </fieldset>
+      <fieldset class="people">
+        <legend>Sign in as</legend>
+        <label><input type="radio" name="person" value="aisha" checked><span>Aisha, customer</span></label>
+        <label id="ben"><input type="radio" name="person" value="ben"><span>Ben, customer</span></label>
+        <label><input type="radio" name="person" value="lead"><span>Support lead</span></label>
+      </fieldset>
+      <div class="enter">
+        <label>Password
+          <input id="password" type="password" autocomplete="current-password" required>
+        </label>
+        <button>Sign in</button>
+      </div>
+      <p class="meta">Everything here is made up: the shops, the orders and the money.</p>
+    </form>
+    <section class="story" aria-labelledby="story-title">
+      <h2 id="story-title">How a refund works here</h2>
+      <ol>
+        <li><strong>The customer explains</strong>The assistant finds the order and reads the shop's own rules.</li>
+        <li><strong>The shop's code checks</strong>Java applies the rules and works out the amount. The AI can't change it.</li>
+        <li><strong>A person decides</strong>The support lead approves or rejects, and the customer sees it in the chat.</li>
+      </ol>
+    </section>
     </div>
 
-    <section id="chat" hidden>
-      <ol id="lines" class="chat" aria-live="polite"></ol>
-      <form id="send">
-        <label>Your message
-          <input id="text" maxlength="1000" required autocomplete="off"
-                 placeholder="My headphones arrived broken, I want a refund.">
-        </label>
-        <button>Send</button>
-      </form>
-    </section>
+    <div id="customer" class="columns" hidden>
+      <aside aria-labelledby="orders-title">
+        <h2 id="orders-title">Your orders</h2>
+        <ol id="orders" class="orders"></ol>
+      </aside>
+      <section class="panel" aria-labelledby="chat-title">
+        <div class="panel-head">
+          <h2 id="chat-title">Ask the assistant</h2>
+          <button id="new-chat" type="button" class="quiet">New chat</button>
+        </div>
+        <div id="scroll" class="scroll">
+          <div id="welcome" class="welcome">
+            <p>I can find your orders, explain the shop's rules and prepare a refund. A person approves every refund.</p>
+            <div id="ideas" class="ideas"></div>
+          </div>
+          <ol id="lines" class="chat" aria-live="polite"></ol>
+        </div>
+        <form id="send">
+          <input id="text" maxlength="1000" required autocomplete="off" aria-label="Your message"
+                 placeholder="Write a message">
+          <button>Send</button>
+        </form>
+      </section>
+    </div>
 
-    <section id="desk" hidden>
-      <h2>Refunds to decide</h2>
-      <ol id="waiting"></ol>
-      <h2>Decided</h2>
-      <ol id="decided"></ol>
-      <h2>Activity</h2>
-      <ol id="activity" class="log"></ol>
-    </section>
-
-    <p id="message" role="status"></p>
+    <div id="desk" hidden>
+      <dl id="numbers" class="numbers"></dl>
+      <div class="columns lead">
+        <section aria-labelledby="waiting-title">
+          <h2 id="waiting-title">Refunds to decide</h2>
+          <ol id="waiting" class="refunds"></ol>
+          <h2>Decided</h2>
+          <ol id="decided" class="decided"></ol>
+        </section>
+        <aside>
+          <div id="handover-part" hidden>
+            <h2>Asked for a person</h2>
+            <ol id="handovers" class="log"></ol>
+          </div>
+          <h2>Activity</h2>
+          <ol id="activity" class="log"></ol>
+        </aside>
+      </div>
+    </div>
   </main>
 </body>
 </html>

@@ -98,7 +98,7 @@ class OrderTools {
                 outcome.decision().amount(), CURRENCY, outcome.decision().explanation(), null);
     }
 
-    private static OrderView view(Order order, LocalDate today) {
+    static OrderView view(Order order, LocalDate today) {
         return new OrderView(order.id(), order.status(today), order.placedOn().toString(),
                 order.expectedOn().toString(),
                 order.deliveredOn() == null ? null : order.deliveredOn().toString(),

@@ -54,7 +54,7 @@ class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/", "/index.html", "/app.js", "/style.css")
                         .permitAll()
                         // The AI works with a customer's token, so it can never reach a lead's actions.
-                        .requestMatchers("/mcp", "/api/chat", "/api/chat/*").hasAuthority("customer")
+                        .requestMatchers("/mcp", "/api/chat", "/api/chat/*", "/api/orders").hasAuthority("customer")
                         .requestMatchers(HttpMethod.POST, "/api/handovers").hasAuthority("customer")
                         .requestMatchers("/api/refunds/*/decision", "/api/activity", "/api/handovers")
                         .hasAuthority("lead")
