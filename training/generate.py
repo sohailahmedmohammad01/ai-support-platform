@@ -8,6 +8,7 @@ import json
 import os
 import random
 import re
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -26,7 +27,7 @@ LABELS = {
 }
 LANGUAGES = {"English": 2, "Hinglish (Hindi in Latin letters, mixed with English)": 1, "Spanish": 1, "German": 1}
 STYLES = ["very short, like a text message", "angry or impatient", "with typing mistakes and no punctuation",
-          "long, with details that don't matter", "polite and indirect, without the obvious words"]
+          "30 to 40 words long, with details that don't matter", "polite and indirect, without the obvious words"]
 ITEMS = ["headphones", "a kettle", "running shoes", "a desk lamp", "tea", "a phone case", "a winter jacket",
          "a chair", "a toy", "a watch", "curtains", "a blender", "a book", "a backpack", "face cream"]
 SHAPE = {"type": "object", "required": ["messages"], "properties": {
@@ -36,7 +37,7 @@ SHAPE = {"type": "object", "required": ["messages"], "properties": {
 def ask(prompt: str, seed: int) -> list[str]:
     body = {"model": MODEL, "stream": False, "think": False, "format": SHAPE, "keep_alive": "10m",
             "messages": [{"role": "user", "content": prompt}],
-            "options": {"temperature": 0.9, "seed": seed, "num_predict": 1200, "num_ctx": 4096}}
+            "options": {"temperature": 0.9, "seed": seed, "num_predict": 1200, "num_ctx": 8192}}
     request = urllib.request.Request(URL, json.dumps(body).encode(), {"Content-Type": "application/json"})
     with urllib.request.urlopen(request, timeout=300) as answer:
         return json.loads(json.load(answer)["message"]["content"])["messages"]
@@ -64,6 +65,8 @@ def main() -> None:
                     f"In every message the customer {LABELS[label]}. Style: {style}. "
                     f"If a product fits, use one of: {items}. Vary the first words and the length. "
                     "Write only the messages, without names or numbers in front.", number)
+            except urllib.error.URLError as problem:
+                raise SystemExit(f"The AI model can't be reached: {problem.reason}. Run this again to continue.")
             except (OSError, ValueError, KeyError) as problem:
                 print("skipped", job, type(problem).__name__, flush=True)
                 continue

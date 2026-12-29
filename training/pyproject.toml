@@ -1,0 +1,9 @@
+[project]
+name = "training"
+version = "0.1.0"
+description = "Trains the small model that sorts customer messages"
+requires-python = ">=3.12,<3.14"
+dependencies = ["numpy", "onnx", "onnxruntime", "onnxscript", "torch", "transformers"]
+
+[tool.uv]
+package = false
