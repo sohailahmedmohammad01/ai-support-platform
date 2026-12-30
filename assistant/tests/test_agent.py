@@ -28,6 +28,7 @@ class AgentTests(unittest.TestCase):
         self.models_for = []
         FakeShop.saved, FakeShop.calls, FakeShop.handovers, FakeKnowledge.asked = {}, [], [], []
         self.read_reported = AsyncMock(return_value={"paid": [], "requested": []})
+        self.wants_person = AsyncMock(return_value=False)
         self.read_claims = AsyncMock(return_value={"lamp": "DAMAGED", "mug": "DAMAGED"})
 
     def start(self, *replies) -> TestClient:
@@ -41,6 +42,7 @@ class AgentTests(unittest.TestCase):
             patch.object(api, "build_model", lambda shop: self.models_for.append(shop) or self.model),
             patch.object(graph, "read_claims", self.read_claims),
             patch.object(graph, "read_reported", self.read_reported),
+            patch.object(graph, "wants_person", self.wants_person),
         ):
             patcher.start()
             self.addCleanup(patcher.stop)
@@ -171,6 +173,33 @@ class AgentTests(unittest.TestCase):
         self.assertIn("passed to the shop's support lead", chat["lines"][-1]["text"])
         chat = self.send(client, "Thanks", chat["conversation"]).json()
         self.assertEqual(chat["lines"][-1]["text"], "You're welcome.")
+
+    def test_a_request_for_a_person_does_not_depend_on_the_agent(self):
+        self.wants_person.side_effect = [True, False]
+        client = self.start(AIMessage("I can't find anything about humans."), AIMessage("You're welcome."))
+        chat = self.send(client, "I want to talk to a human").json()
+        self.assertEqual(FakeShop.handovers, ["I want to talk to a human"])
+        self.assertIn("DONE", self.model.seen[0][-1].text)
+        self.assertIn("passed to the shop's support lead", chat["lines"][-1]["text"])
+        chat = self.send(client, "Thanks", chat["conversation"]).json()
+        self.assertEqual(chat["lines"][-1]["text"], "You're welcome.")
+        self.assertEqual(len(FakeShop.handovers), 1)
+
+    def test_after_a_handover_a_wrong_reply_is_dropped(self):
+        self.wants_person.return_value = True
+        self.read_reported.return_value = {"paid": [], "requested": ["UNCLEAR"]}
+        client = self.start(AIMessage("Your request was sent."))
+        chat = self.send(client, "I want to talk to a human").json()
+        self.assertEqual([line["text"] for line in chat["lines"]],
+                         ["I want to talk to a human", "Your messages were passed to the shop's support lead."])
+
+    def test_the_chat_goes_on_when_the_person_check_fails(self):
+        self.wants_person.side_effect = ValueError("unreadable")
+        client = self.start(AIMessage("It arrives on Friday."))
+        with self.assertLogs("uvicorn.error", "WARNING"):
+            chat = self.send(client, "Where is my lamp?").json()
+        self.assertEqual(chat["lines"][-1]["text"], "It arrives on Friday.")
+        self.assertEqual(FakeShop.handovers, [])
 
     def test_a_handover_that_fails_is_not_confirmed(self):
         client = self.start(use("ask_for_person"), AIMessage("Please try again later."))

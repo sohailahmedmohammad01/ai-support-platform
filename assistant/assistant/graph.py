@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from typing import Annotated, TypedDict
 
 from langchain_core.language_models import BaseChatModel
-from langchain_core.messages import AIMessage, AnyMessage, HumanMessage, SystemMessage, ToolMessage
+from langchain_core.messages import AIMessage, AnyMessage, HumanMessage, RemoveMessage, SystemMessage, ToolMessage
 from langgraph.graph import END, START, StateGraph
 from langgraph.graph.message import add_messages
 from langgraph.runtime import Runtime
@@ -22,12 +22,15 @@ from assistant.claims import read_claims
 from assistant.knowledge import Passage
 from assistant.replies import is_true, read_reported
 from assistant.shop import Shop
+from assistant.wants import wants_person
 
 log = logging.getLogger("uvicorn.error")
 MAX_STEPS = 8
 STATUS = "status"  # Marks messages written by our code, not by the AI.
 SEARCH = "search_shop_rules"
 PERSON = "ask_for_person"
+HANDED_OVER = "DONE. The support lead can read the customer's messages now. Don't promise when they answer."
+NOT_HANDED_OVER = "It did not work. Say that the customer should try again later."
 SORRY = "I couldn't finish this. Please say it another way, or ask for a person."
 
 PROMPT = """You are the support assistant of a small online shop. You help the signed-in customer with \
@@ -106,15 +109,29 @@ def build_graph(checkpointer):
     async def look_up(state: State, runtime: Runtime[Context]) -> State:
         # Our code always does this first, because a small model often forgets to look and then makes up an answer.
         number, question = len(state["messages"]), state["messages"][-1].text
-        orders, passages = await asyncio.gather(
-            runtime.context.shop.call("list_orders", {}, ""), runtime.context.search(question))
+        orders, passages, person = await asyncio.gather(
+            runtime.context.shop.call("list_orders", {}, ""), runtime.context.search(question),
+            asks_for_person(runtime.context.model, question))
         calls = [{"name": "list_orders", "args": {}, "id": f"orders-{number}"},
                  {"name": SEARCH, "args": {"question": question}, "id": f"rules-{number}"}]
         # Finding nothing here is normal: many messages are only about an order, or not in English.
         rules = as_text(passages) if passages else "Nothing found for these words."
-        return {"messages": [AIMessage("", tool_calls=calls),
-                             ToolMessage(orders, tool_call_id=calls[0]["id"], name="list_orders"),
-                             ToolMessage(rules, tool_call_id=calls[1]["id"], name=SEARCH)]}
+        results = [ToolMessage(orders, tool_call_id=calls[0]["id"], name="list_orders"),
+                   ToolMessage(rules, tool_call_id=calls[1]["id"], name=SEARCH)]
+        handed_over = False
+        if person:
+            handed_over = await hand_over(runtime.context.shop, said_by_customer(state["messages"]))
+            calls.append({"name": PERSON, "args": {}, "id": f"person-{number}"})
+            results.append(ToolMessage(HANDED_OVER if handed_over else NOT_HANDED_OVER,
+                                       tool_call_id=calls[2]["id"], name=PERSON))
+        return {"messages": [AIMessage("", tool_calls=calls), *results], "handed_over": handed_over}
+
+    async def asks_for_person(model: BaseChatModel, message: str) -> bool:
+        try:
+            return await wants_person(model, message)
+        except Exception as error:  # The chat goes on, and the AI can still use its own tool.
+            log.warning("person check failed: %s", type(error).__name__)
+            return False
 
     async def think(state: State, runtime: Runtime[Context]) -> State:
         bound = runtime.context.model.bind_tools([*runtime.context.shop.schemas(), SEARCH_TOOL, PERSON_TOOL])
@@ -133,8 +150,7 @@ def build_graph(checkpointer):
                 text = as_text(await runtime.context.search(str(call["args"].get("question", ""))))
             elif call["name"] == PERSON:
                 handed_over = handed_over or await hand_over(runtime.context.shop, said)
-                text = ("DONE. The support lead can read the customer's messages now. Don't promise when they answer."
-                        if handed_over else "It did not work. Say that the customer should try again later.")
+                text = HANDED_OVER if handed_over else NOT_HANDED_OVER
             elif text is None:
                 text = await runtime.context.shop.call(call["name"], call["args"], said)
             results.append(ToolMessage(text, tool_call_id=call["id"], name=call["name"]))
@@ -179,6 +195,9 @@ def build_graph(checkpointer):
         refunds = list((await runtime.context.shop.refunds()).values())
         if is_true(reported, refunds):
             return {}
+        if state.get("handed_over"):
+            # "Your request was sent" can look like a refund here. The next line, written by our code, is enough.
+            return {"messages": [RemoveMessage(id=reply.id)]}
         # The same id overwrites the reply, so the AI doesn't read its own mistake later.
         return {"messages": [AIMessage(records(refunds), name=STATUS, id=reply.id)]}
 
