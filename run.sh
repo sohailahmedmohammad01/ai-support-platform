@@ -67,9 +67,11 @@ case "${1:-start}" in
     # The simulated backup gives the same sentence to everybody, so real chats don't use it.
     GATEWAY_ROUTES_SUPPORT="${GATEWAY_ROUTES_SUPPORT:-local}" java -jar gateway/target/gateway.jar &
     java -jar orders/target/orders.jar &
+    java -Xmx256m -jar audit/target/audit.jar &
     (cd assistant && exec .venv/bin/uvicorn assistant.api:app --host 127.0.0.1 --port 8000) &
     services=$(jobs -pr | wc -l)
     until curl -sf http://127.0.0.1:8101/actuator/health >/dev/null \
+        && curl -sf http://127.0.0.1:8102/actuator/health >/dev/null \
         && curl -sf http://127.0.0.1:8000/health >/dev/null && curl -sf http://127.0.0.1:8080/ >/dev/null; do
       [ "$(jobs -pr | wc -l)" -eq "$services" ] || { echo "A service stopped. See the messages above."; exit 1; }
       sleep 1

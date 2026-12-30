@@ -28,7 +28,9 @@ import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
 
 /** Uses the service from the outside, the way the agent and the web page do. */
-@SpringBootTest(properties = {"orders.jwt-secret=a-test-secret-with-at-least-32-characters", "orders.demo-password=a-test-password"})
+@SpringBootTest(properties = {"orders.jwt-secret=a-test-secret-with-at-least-32-characters", "orders.demo-password=a-test-password",
+        // These tests have no Kafka. See OutboxTests.
+        "orders.publish-every=1h"})
 @Import(TestDatabase.class)
 @AutoConfigureMockMvc
 class OrdersTests {

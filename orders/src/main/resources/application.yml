@@ -14,6 +14,15 @@ spring:
     user: ${spring.datasource.username}
     password: ${spring.datasource.password}
     default-schema: orders
+  kafka:
+    bootstrap-servers: ${KAFKA_SERVERS:localhost:9092}
+    producer:
+      acks: all
+      properties:
+        # Give up in seconds when Kafka is down. The event stays in the outbox and is sent later.
+        max.block.ms: 5000
+        request.timeout.ms: 5000
+        delivery.timeout.ms: 10000
   ai:
     mcp:
       server:
@@ -35,3 +44,4 @@ orders:
   demo-password: ${DEMO_PASSWORD}
   agent-url: ${ASSISTANT_URL:http://localhost:8000}
   seed: ${ORDERS_SEED:classpath:demo-shops.json}
+  publish-every: 1s

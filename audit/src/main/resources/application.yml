@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: audit
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/platform}
+    username: ${DB_USER:platform}
+    password: ${DB_PASSWORD:}
+    hikari:
+      # The service gives up the owner's rights. See V1__audit.sql.
+      connection-init-sql: SET ROLE audit_app; SET search_path TO audit
+  flyway:
+    url: ${spring.datasource.url}
+    user: ${spring.datasource.username}
+    password: ${spring.datasource.password}
+    default-schema: audit
+  kafka:
+    bootstrap-servers: ${KAFKA_SERVERS:localhost:9092}
+    consumer:
+      group-id: audit
+      # A new reader starts with the oldest event, so it misses nothing.
+      auto-offset-reset: earliest
+
+server:
+  port: 8102
+
+audit:
+  # No default on purpose. It is the same secret that signs the sign-in tokens.
+  jwt-secret: ${JWT_SECRET}

@@ -38,13 +38,16 @@ class RefundService {
     private final OrderStore orders;
     private final RefundPolicy policy;
     private final ActivityLog log;
+    private final Outbox outbox;
     private final Clock clock;
 
-    RefundService(ShopDb db, OrderStore orders, RefundPolicy policy, ActivityLog log, Clock clock) {
+    RefundService(ShopDb db, OrderStore orders, RefundPolicy policy, ActivityLog log, Outbox outbox,
+            Clock clock) {
         this.db = db;
         this.orders = orders;
         this.policy = policy;
         this.log = log;
+        this.outbox = outbox;
         this.clock = clock;
     }
 
@@ -82,14 +85,20 @@ class RefundService {
         if (outcome.refund() != null || !outcome.decision().allowed()) {
             return outcome;
         }
-        int added = db.in(shop, sql -> sql.sql("""
-                INSERT INTO refunds (shop, item_id, reason, amount, customer_message, status, requested_at)
-                VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT (shop, item_id) DO NOTHING""")
-                .params(shop, itemId, reason.name(), outcome.decision().amount(),
-                        message.length() <= 1000 ? message : message.substring(0, 1000),
-                        Status.WAITING.name(), LocalDateTime.now(clock))
-                .update());
-        return new Outcome(ofItem(shop, itemId).orElseThrow(), added == 1, null);
+        return db.in(shop, sql -> {
+            int added = sql.sql("""
+                    INSERT INTO refunds (shop, item_id, reason, amount, customer_message, status, requested_at)
+                    VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT (shop, item_id) DO NOTHING""")
+                    .params(shop, itemId, reason.name(), outcome.decision().amount(),
+                            message.length() <= 1000 ? message : message.substring(0, 1000),
+                            Status.WAITING.name(), LocalDateTime.now(clock))
+                    .update();
+            Refund refund = ofItem(shop, itemId).orElseThrow();
+            if (added == 1) {
+                outbox.add(shop, "REFUND_REQUESTED", refund, customer);
+            }
+            return new Outcome(refund, added == 1, null);
+        });
     }
 
     /** Pays or rejects a waiting refund. Returns nothing if it was already decided or doesn't exist. */
@@ -113,6 +122,7 @@ class RefundService {
             }
             log.add(shop, lead, approve ? "approve_refund" : "reject_refund",
                     "refund " + id + ", " + refund.itemName() + ", " + refund.amount());
+            outbox.add(shop, approve ? "REFUND_PAID" : "REFUND_REJECTED", refund, lead);
             return Optional.of(refund);
         });
     }
