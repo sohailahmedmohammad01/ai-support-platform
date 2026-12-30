@@ -31,6 +31,9 @@ def ask(client: httpx.Client, text: str) -> dict:
     return chat
 
 
+page = httpx.get(URL)
+check("the web page and its files are there", 'src="/app.js"' in page.text and all(
+    httpx.get(URL + file).status_code == 200 for file in ("/app.js", "/style.css")))
 lamp, tea = login("lamp-shop", "aisha"), login("tea-shop", "aisha")
 lead, tea_lead = login("lamp-shop", "lead"), login("tea-shop", "lead")
 

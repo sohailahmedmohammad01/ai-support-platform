@@ -5,16 +5,16 @@ and prepares refunds. **The AI can only ask for a refund. Java code decides if t
 much it is, and a person approves it before any (pretend) money moves.** Each shop has its own data, documents,
 rules, AI budget and look.
 
-Java 17 and Spring Boot for the services, Python with LangGraph and FastAPI for the agent, PostgreSQL, Redis,
-Kafka and Qdrant. It runs on one computer with a free local model (Qwen3 8B) and no API key. The shops, orders and
-money are made up.
+Java 17 and Spring Boot for the services, Python with LangGraph and FastAPI for the agent, React and TypeScript for
+the page, PostgreSQL, Redis, Kafka and Qdrant. It runs on one computer with a free local model (Qwen3 8B) and no API
+key. The shops, orders and money are made up.
 
 **What it shows:**
 - With Kafka stopped, a refund was still approved within 0.02 seconds. Both waiting events arrived 3 seconds after
   Kafka was running again.
 - Two copies of the gateway, asked at the same moment, never spend more than a shop's daily AI budget.
 - PostgreSQL itself keeps each shop's orders, refunds and events apart, even if a query forgets to.
-- 105 automatic tests, run against real PostgreSQL, Redis and Kafka.
+- 121 automatic tests. The Java ones run against real PostgreSQL, Redis and Kafka.
 
 [Watch the 85-second demo](https://sohailahmedmohammad01.github.io/Portfolio/videos/ai-support-platform-demo.mp4)
 
@@ -50,6 +50,7 @@ curl -s localhost:8102/api/audit -H "Authorization: Bearer $TOKEN" | python3 -m 
 |---|---|
 | `./run.sh test` | All tests. They need Docker, but not the AI model |
 | `./run.sh smoke` | Asks the running platform real questions, with the real model. Needs fresh demo data |
+| `./run.sh page` | For work on the page: shows changes at once on http://localhost:5173. Needs the running platform |
 | `./run.sh reset` | Clears the demo data. Stop the platform first |
 | `docker compose stop` | Stops the databases, which keep running after Ctrl+C |
 
@@ -57,7 +58,8 @@ curl -s localhost:8102/api/audit -H "Authorization: Bearer $TOKEN" | python3 -m 
 
 ```mermaid
 flowchart LR
-  U[Customer or support lead] --> O[Order service, Java]
+  U[Customer or support lead] --> W[Web page, React]
+  W --> O[Order service, Java]
   O -->|message and token| A[Agent, Python]
   A -->|MCP tools and token| O
   A --> G[LLM gateway, Java]
@@ -73,7 +75,8 @@ flowchart LR
 | Part | What it does |
 |---|---|
 | [`gateway`](gateway) | The only way to the AI model. Checks each shop's key, pace and budget, and records what every request cost |
-| [`orders`](orders) | Orders, refund rules, approvals and the web page. Offers its tools to the agent over MCP |
+| [`orders`](orders) | Orders, refund rules and approvals. Hands out the web page, and offers its tools to the agent over MCP |
+| [`web`](web) | The page for customers and support leads, in React and TypeScript |
 | [`assistant`](assistant) | The agent, the document search and the saved chats |
 | [`audit`](audit) | Reads refund events from Kafka and keeps a history that it can't change |
 | [`simulator`](simulator) | A pretend AI provider that tests can slow down or break |
@@ -130,6 +133,7 @@ final change, so this is an early result and not a benchmark.
 | | Tests | They cover |
 |---|---|---|
 | Java | 78 | Refund rules, shops kept apart, 1 payment when approvals arrive together, budgets, provider failures, Kafka and database outages |
+| Page | 16 | Signing in and out, waiting for a decision, late and failed answers, two leads deciding at once |
 | Python | 27 | The agent's steps, wrong replies, passing on a chat, saved chats, document search |
 
 The Java tests start real PostgreSQL, Redis and Kafka in Docker. The AI model is replaced in the automatic tests, so
@@ -145,4 +149,4 @@ they check the code around the AI and not how good its answers are.
 - **It isn't ready for real customers.** The demo uses one shared password, one Kafka server and no encryption
   between services.
 
-Next: a React page, Kubernetes, monitoring, quality and load tests, and the small model.
+Next: Kubernetes, monitoring, quality and load tests, and the small model.

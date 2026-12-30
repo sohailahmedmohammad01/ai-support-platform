@@ -38,6 +38,11 @@
   </dependencies>
   <build>
     <finalName>orders</finalName>
+    <resources>
+      <resource><directory>src/main/resources</directory></resource>
+      <!-- The built web page. run.sh builds it first. -->
+      <resource><directory>../web/dist</directory><targetPath>static</targetPath></resource>
+    </resources>
     <plugins>
       <plugin>
         <groupId>org.springframework.boot</groupId>

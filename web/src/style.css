@@ -16,8 +16,8 @@
   --banner: light-dark(#cfe3cd, #1c3527); --on-banner: light-dark(#14301f, #eaf4ec); --banner-soft: light-dark(#3b5a47, #a9c4b2); --light: light-dark(#24644a, #9fd8b2);
 }
 * { box-sizing: border-box; }
-[hidden] { display: none !important; }
-body { margin: 0; font: 16px/1.55 "Avenir Next", "Segoe UI", system-ui, sans-serif; background: var(--page); color: var(--text); }
+body { margin: 0; }
+.app { min-height: 100dvh; font: 16px/1.55 "Avenir Next", "Segoe UI", system-ui, sans-serif; background: var(--page); color: var(--text); }
 .wide { width: min(1120px, 100% - 40px); margin-inline: auto; }
 h1, h2, .amount, dd { font-family: var(--display); text-wrap: balance; }
 h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.1; font-weight: 600; }
@@ -30,10 +30,9 @@ ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 .banner .wide { position: relative; min-height: 180px; padding: 28px 0; display: flex; align-items: center; gap: 24px; }
 .names { flex: 1; position: relative; z-index: 1; }
 .names p { margin: 0; color: var(--banner-soft); max-width: 46ch; }
-#kicker { margin-bottom: 4px; font-size: .9rem; }
-#tagline { margin-top: 8px; }
-.sign { position: absolute; top: 0; right: 0; height: 100%; display: none; }
-[data-shop=lamp-shop] .lamp, [data-shop=tea-shop] .tea { display: block; }
+.names .kicker { margin-bottom: 4px; font-size: .9rem; }
+.names .tagline { margin-top: 8px; }
+.sign { position: absolute; top: 0; right: 0; height: 100%; }
 .sign path:not(.glow) { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
 .lamp .cord { stroke: #5d6a90; stroke-width: 3; }
 .lamp path.shade { fill: #e9edf8; }
@@ -58,12 +57,12 @@ button.quiet:hover { background: var(--tint); }
 .bar :focus-visible { outline-color: currentColor; }
 
 main { padding: 32px 0 48px; }
-#message:empty { display: none; }
-#message { margin: 0 0 20px; padding: 12px 16px; border-radius: 10px; background: var(--tint); }
+.message:empty { display: none; }
+.message { margin: 0 0 20px; padding: 12px 16px; border-radius: 10px; background: var(--tint); }
 
 /* Sign-in */
 .entrance { display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 1fr); gap: 72px; align-items: start; }
-#login { display: grid; gap: 28px; }
+.login { display: grid; gap: 28px; }
 .story ol { counter-reset: step; }
 .story li { position: relative; padding: 0 0 24px 54px; color: var(--soft); counter-increment: step; }
 .story li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 600; }
@@ -77,14 +76,14 @@ legend { margin-bottom: 10px; padding: 0; font-weight: 600; }
 .shops input, .people input { position: absolute; opacity: 0; }
 .card:has(:focus-visible), .people span:has(:focus-visible), .people :focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
 .swatch { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 10px solid; }
-.lamp-swatch { background: #ffc75a; border-color: #131b33; }
-.tea-swatch { background: #24644a; border-color: #cfe3cd; }
+.swatch.lamp-shop { background: #ffc75a; border-color: #131b33; }
+.swatch.tea-shop { background: #24644a; border-color: #cfe3cd; }
 .people span { display: block; padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); cursor: pointer; }
 .people :checked + span { background: var(--accent); color: var(--on-accent); border-color: transparent; }
 .enter { display: flex; gap: 12px; align-items: end; }
 .enter label { flex: 1; font-weight: 600; }
 .enter input { margin-top: 8px; font-weight: 400; }
-#login .meta { margin: 0; }
+.login .meta { margin: 0; }
 
 /* Customer */
 .columns { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 32px; align-items: start; }
@@ -114,7 +113,10 @@ legend { margin-bottom: 10px; padding: 0; font-weight: 600; }
 .chat .status { max-width: 100%; align-self: stretch; border-radius: 12px; background: transparent; border: 1.5px solid var(--wait); }
 .chat .status.done { border-color: var(--line); }
 .chat .busy { color: var(--soft); background: transparent; padding-left: 0; }
-#send { display: flex; gap: 10px; padding: 14px; border-top: 1px solid var(--line); }
+.send { display: flex; gap: 10px; padding: 14px; border-top: 1px solid var(--line); }
+
+.chat-problem:empty { display: none; }
+.chat-problem { margin: 0; padding: 12px 16px; border-top: 1px solid var(--line); color: var(--bad); }
 
 /* Support lead */
 .lead { grid-template-columns: minmax(0, 1fr) 340px; }
